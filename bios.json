@@ -132,7 +132,7 @@
     "naissance": "2001-08-16",
     "taille": "1,78",
     "surnom": "?",
-    "nationalite": "?",
+    "nationalite": "fr, ru",
     "team": "MMA Performance Center (Paris)",
     "coach": "Nicolas Ott",
     "tapology": "https://www.tapology.com/fightcenter/fighters/245988-chamsoudinov-baysangur",
@@ -176,7 +176,7 @@
     "instagram": "https://www.instagram.com/davygallon/",
     "wikipedia": "https://fr.wikipedia.org/wiki/Davy_Gallon",
     "nom_complet": "?",
-    "bio": "Originaire de Caen, Davy Gallon est un ancien judoka de niveau national. Il passe professionnel en MMA en 2011. En 2019, il met KO l'ancien combattant de l'UFC Ross Pearson d'un coup de pied retourné, un finish qui fait le tour du monde. Il passe ensuite par le Bellator de 2021 à 2023, puis par le KSW. En 2026, il remporte la finale du tournoi des poids légers à 100 000 € de l'Hexagone MMA face à Théo Ulrich."
+    "bio": "Originaire de Caen, Davy Gallon est un ancien judoka de niveau national. Il passe professionnel en MMA en 2011. En 2019, il met KO l'ancien combattant de l'UFC Ross Pearson d'un coup de pied retourné, un finish qui fait le tour du monde. Il passe ensuite par le Bellator de 2021 à 2023, puis par le KSW. En 2026, il atteint la finale du tournoi des poids légers à 100 000 € de l'Hexagone MMA, après avoir battu à la décision le champion de l'organisation, Wilson Varela."
   },
   "Theo Ulrich": {
     "naissance": "2001",
@@ -226,7 +226,7 @@
     "instagram": "https://www.instagram.com/matthieu_lethoduclos/",
     "wikipedia": "?",
     "nom_complet": "?",
-    "bio": "Originaire du Nord de la France, Matthieu Letho Duclos pratique la force athlétique à un niveau national avant de découvrir le MMA à 20 ans. Il se fait d'abord connaître comme arbitre des combats amateurs d'Ibra TV, dont les vidéos cumulent des millions de vues. Resté fidèle à son coach Daniel Woirin, il devient champion des poids moyens de l'Hexagone MMA avant de signer à l'UFC en 2026."
+    "bio": "Originaire du Nord de la France, Matthieu Letho Duclos pratique la force athlétique à un niveau national avant de découvrir le MMA à 20 ans. Il se fait d'abord connaître comme arbitre des combats amateurs d'Ibra TV, dont les vidéos cumulent des millions de vues. Resté fidèle à son coach Daniel Woirin, il devient champion des poids moyens de l'Hexagone MMA avant de signer à l'UFC en 2026."
   },
   "Jade Jorand": {
     "naissance": "2000-10-10",
@@ -315,5 +315,158 @@
     "wikipedia": "?",
     "nom_complet": "?",
     "bio": "Franco-Tunisien, Mehdi Saadi commence le taekwondo à 5 ans, puis se tourne vers le jiu-jitsu brésilien, dont il devient ceinture noire en 2021. Formé au MMA Factory, à Paris, il passe professionnel en 2017. Installé à Abu Dhabi depuis 2022, il s'engage en 2026 dans le tournoi des poids plumes du PFL MENA, doté de 100 000 dollars."
+  },
+  "Taylor Lapilus": {
+    "naissance": "1992-04-08",
+    "taille": "1,68",
+    "surnom": "?",
+    "nationalite": "?",
+    "team": "District Training Zone (Paris)",
+    "coach": "Johnny Frachey",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/52612-taylor-lapilus",
+    "instagram": "https://www.instagram.com/taylor_d.i_lapilus/",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Taylor_Lapilus",
+    "nom_complet": "?",
+    "bio": "Taylor Lapilus grandit en Seine-Saint-Denis et découvre les sports de combat dans les pas de son grand frère Damien Lapilus, à qui il rend hommage avec son surnom « Double Impact ». Passé professionnel en 2012, il signe à l'UFC deux ans plus tard et y gagne trois de ses quatre combats, mais l'organisation ne le garde pas. Champion de l'ARES en 2022, il retrouve l'UFC en 2023, en est de nouveau écarté en 2025 malgré le même bilan, puis rejoint le PFL. Il est aussi consultant MMA sur RMC Sport."
+  },
+  "Abdoul Abdouraguimov": {
+    "naissance": "1995-08-01",
+    "taille": "1,78",
+    "surnom": "The Lazy King",
+    "nationalite": "fr, ru",
+    "team": "Delariva (Nantes)",
+    "coach": "Beto Ramos",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/145174-abdoul-abdouraguimov",
+    "instagram": "https://www.instagram.com/lazykingmma",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Abdoul_Abdouraguimov",
+    "nom_complet": "?",
+    "bio": "Né au Daghestan, Abdoul Abdouraguimov arrive en France à 14 ans et fait de Nantes sa ville. Il découvre les sports de combat à 16 ans par la lutte, puis le jiu-jitsu brésilien, dont il devient plusieurs fois champion de France. Passé professionnel en 2016, il devient champion du Brave CF en 2019, puis de l'ARES dans deux catégories, avant de rejoindre le PFL en 2023. Son surnom, « The Lazy King », lui vient de ses partenaires, qui le trouvaient paresseux à l'entraînement malgré son talent."
+  },
+  "Alex Lohore": {
+    "naissance": "1989-12-19",
+    "taille": "1,85",
+    "surnom": "Da Killa King",
+    "nationalite": "?",
+    "team": "Allrounders MMA (Londres)",
+    "tapology": "?",
+    "instagram": "https://www.instagram.com/dakillakingmma/",
+    "wikipedia": "?",
+    "nom_complet": "Alex Lohoré",
+    "bio": "Alex Lohoré grandit à Bobigny, en Seine-Saint-Denis, dans une famille d'origine ivoirienne, puis s'installe à Londres à 15 ans. Il découvre le MMA en 2012 et passe professionnel en 2014 en Angleterre. Après un passage au Bellator, il devient champion du BAMMA en 2017. Il combat ensuite à travers l'Europe, au Cage Warriors, à l'Oktagon et au KSW, avant de devenir champion intérimaire du Brave CF en 2025 et de rejoindre le PFL en 2026."
+  },
+  "Oualy Tandia": {
+    "naissance": "2002-05-13",
+    "taille": "1,91",
+    "surnom": "L'Arracheur de rêves",
+    "nationalite": "fr, ml",
+    "team": "District Training Zone (Paris)",
+    "coach": "Johnny Frachey",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/364456-oualy-tandia",
+    "instagram": "https://www.instagram.com/oualy_tandia/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Oualy Tandia grandit dans la cité des Tarterêts, à Corbeil-Essonnes, dans une famille d'origine malienne. Il commence le MMA à 12 ans et va chercher son striking jusqu'en Seine-et-Marne, à la Team Bilos. Chez les amateurs, il devient deux fois champion de France et décroche le bronze aux championnats du monde IMMAF. Passé professionnel en 2025 à l'Hexagone MMA, il en devient champion en mai 2026, puis signe au PFL."
+  },
+  "Ilian Bouafia": {
+    "naissance": "1996-11-13",
+    "taille": "1,96",
+    "surnom": "?",
+    "nationalite": "fr, dz",
+    "team": "MMA Performance Center (Paris)",
+    "coach": "Nicolas Ott",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/298832-ilian-bouafia",
+    "instagram": "https://www.instagram.com/bouafia.ilian/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Né à Roubaix, Ilian Bouafia est un Franco-Algérien, frère de Sofiane Bouafia. Passé professionnel en 2021, il combat à l'ARES et prépare ses débuts aux côtés de Khamzat Chimaev. En août 2025, il remporte son combat au Dana White's Contender Series, mais repart sans contrat UFC, Dana White jugeant sa victoire pas assez spectaculaire. En 2026, il dispute le tournoi à 100 000 € de l'Hexagone MMA, où il s'incline en demi-finale face à Matthieu Letho Duclos, avant de rejoindre le PFL."
+  },
+  "Baris Adiguzel": {
+    "naissance": "1999",
+    "taille": "1,73",
+    "surnom": "?",
+    "nationalite": "fr, tr",
+    "team": "Boxing Squad (Nice)",
+    "coach": "Aldric Cassata",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/198193-baris-adiguzel",
+    "instagram": "https://www.instagram.com/baris_adiguzeloff/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Né en Turquie, Baris Adiguzel arrive à Nice à 11 ans. Doué pour le football, il découvre les sports de combat grâce à un ami qui l'emmène au Boxing Squad, avant de devenir champion de l'Hexagone MMA en 2024. L'année suivante, il rejoint le PFL comme remplaçant en demi-finale du tournoi européen, qu'il remporte en finissant ses deux adversaires en moins d'une minute et demie au total."
+  },
+  "Bafode Gassama": {
+    "naissance": "1994-03-13",
+    "taille": "1,88",
+    "surnom": "?",
+    "nationalite": "fr, gn",
+    "team": "MMA Factory (Paris)",
+    "coach": "Fernand Lopez",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/359683-bafode-gassama",
+    "instagram": "https://www.instagram.com/baidoneus/",
+    "wikipedia": "?",
+    "nom_complet": "Bafodé Gassama",
+    "bio": "Né au Mans, Bafodé Gassama est un Franco-Guinéen qui s'installe à Paris à 10 ans. Footballeur jusqu'à ses 20 ans, il découvre le MMA en 2022, à 28 ans, sans avoir jamais pratiqué de sport de combat. Il enchaîne vingt combats amateurs en deux ans, devient deux fois champion de France et vice-champion du monde IMMAF, puis passe professionnel en 2025 à l'Hexagone MMA. Champion de l'organisation en avril 2026, il signe ensuite au PFL."
+  },
+  "Adam Meskini": {
+    "naissance": "1996-07-29",
+    "taille": "1,75",
+    "surnom": "?",
+    "nationalite": "fr, ma",
+    "team": "Old School Academy (Paris)",
+    "coach": "Gaëtan Hurtel",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/208823-adam-meskini",
+    "instagram": "https://www.instagram.com/adammesk_/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Franco-Marocain, Adam Meskini combat pour l'Old School Academy, dans le Val-de-Marne. Passé professionnel en 2019, il se forge une expérience en France, en Allemagne et à l'UAE Warriors à Abu Dhabi, puis passe par le Cage Warriors et le MMA GP, avant de rejoindre le PFL en 2024."
+  },
+  "Brandon Brachet": {
+    "naissance": "2004-11-28",
+    "taille": "?",
+    "surnom": "?",
+    "nationalite": "?",
+    "team": "Team AFC (Roubaix)",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/311055-brachet-brandon",
+    "instagram": "https://www.instagram.com/brachetbrandon/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Originaire d'Hénin-Beaumont, dans le Pas-de-Calais, Brandon Brachet commence les arts martiaux directement par le MMA. Invaincu chez les amateurs, il passe professionnel en 2022 en Belgique, à 18 ans. Il signe ensuite à l'Hexagone MMA en 2025, où il enchaîne les victoires, avant de rejoindre le PFL en 2026."
+  },
+  "Zakaria Hamou": {
+    "naissance": "2001-07-13",
+    "taille": "?",
+    "surnom": "?",
+    "nationalite": "fr, dz",
+    "team": "?",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/339041-zakaria-hamou",
+    "instagram": "https://www.instagram.com/tarzan.92/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Né à Colombes, dans les Hauts-de-Seine, Zakaria Hamou est un Franco-Algérien initié tout petit au sanda par son père. Il y fait toutes les catégories jusqu'en équipe de France, puis passe au MMA à 19 ans, à l'Atch Academy, aux côtés de Salahdine Parnasse. Après avoir remporté la Supreme League du 100% Fight chez les amateurs, il passe professionnel en 2024 à l'Hexagone MMA. Il combat aussi au KSW et à l'ARES, avant de rejoindre le PFL en 2026."
+  },
+  "Amin Bouazza": {
+    "naissance": "?",
+    "taille": "?",
+    "surnom": "Le Chat",
+    "nationalite": "fr, dz",
+    "team": "La Bonne École (Montpellier)",
+    "coach": "Amine Boudegzdame",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/369218-amine-bouazza",
+    "instagram": "https://www.instagram.com/amin_bouazza_/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Franco-Algérien originaire d'Angoulême, Amin Bouazza commence par le karaté avant de se tourner vers le MMA, qu'il pratique aujourd'hui à La Bonne École, à Montpellier. Invaincu chez les amateurs, il passe professionnel en 2024 et rejoint le PFL en 2026."
+  },
+  "Mathilde Aschenbrenner": {
+    "naissance": "1997-02-11",
+    "taille": "1,64",
+    "surnom": "?",
+    "nationalite": "?",
+    "team": "Clinch MMA (Paris)",
+    "coach": "Jean N'Doye",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/311078-mathilde-aschenbrenner",
+    "instagram": "https://www.instagram.com/_matmath/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Mathilde Aschenbrenner grandit dans l'Essonne et commence le karaté à 9 ans, jusqu'à atteindre la ceinture noire. En 2019, en allant à un cours de boxe, elle se trompe de salle et découvre le MMA, qui devient une révélation. Championne de France amateur, elle intègre l'équipe de France et devient championne d'Europe IMMAF en 2022. Passée professionnelle en 2025 à l'Hexagone MMA, elle rejoint le PFL en 2026."
   }
 }
