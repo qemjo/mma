@@ -164,6 +164,8 @@ COMBATTANTS = [
     "Assita Ouattara",
     "Bilal Bakhouche-Chareuf",
     "Tamerlan Albiekov",
+    "Brandon Brachet",
+    "Amin Bouazza",
 ]
 
 # ---------------------------------------------------------------
@@ -233,6 +235,8 @@ FICHES_MANUELLES = {
     "Assita Ouattara": "https://www.sherdog.com/fighter/Assita-Ouattara-477781",
     "Bilal Bakhouche-Chareuf": "https://www.sherdog.com/fighter/Bilal-BakhoucheChareuf-484183",
     "Tamerlan Albiekov": "https://www.sherdog.com/fighter/Tamerlan-Albiekov-366417",
+    "Brandon Brachet": "https://www.sherdog.com/fighter/Brandon-Brachet-408415",
+    "Amin Bouazza": "https://www.sherdog.com/fighter/Amin-Bouazza-429909",
 }
 
 BASE = "https://www.sherdog.com"
