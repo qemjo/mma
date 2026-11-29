@@ -2736,7 +2736,7 @@ def construire_html(mois_groupes, fiches, infos, total, resultats):
 VOTES_ACTIFS = False
 VOTES_DEMO = True
 
-VERSION = 112
+VERSION = 113
 
 
 def ecrire_manifeste():
@@ -2834,6 +2834,36 @@ self.addEventListener("fetch", function (e) {
         f.write(contenu)
 
 
+# Date de derniere vraie modification de chaque fiche, pour le sitemap.
+# Google se fie a <lastmod> seulement s'il est honnete : une fiche qui
+# n'a pas change garde sa date au lieu de prendre celle du jour.
+DATES_SITEMAP = {}   # dates lues dans le sitemap precedent
+DATES_FICHES = {}    # dates retenues pour ce passage
+
+# Ce qui change tout seul d'un jour a l'autre sans que la fiche change
+# vraiment : compte a rebours (J-20, DEMAIN...) et age.
+_VARIABLE = re.compile(r'<span class="(?:jchip[^"]*|chip|age)">[^<]*</span>')
+
+
+def contenu_stable(html):
+    return _VARIABLE.sub("", html)
+
+
+def lire_dates_sitemap():
+    """Dates <lastmod> du sitemap actuel, avant qu'il soit reecrit."""
+    try:
+        with open("sitemap.xml", encoding="utf-8") as f:
+            texte = f.read()
+    except OSError:
+        return {}
+    dates = {}
+    for loc, quand in re.findall(
+            r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", texte):
+        if loc.startswith(SITE_URL + "/"):
+            dates[loc[len(SITE_URL) + 1:]] = quand.strip()
+    return dates
+
+
 def ecrire_robots_et_sitemap(pages=()):
     """Autorise l'indexation et signale les pages aux moteurs."""
     with open("robots.txt", "w", encoding="utf-8") as f:
@@ -2852,9 +2882,10 @@ def ecrire_robots_et_sitemap(pages=()):
                 "    <priority>1.0</priority>\n"
                 "  </url>\n")
         for page in pages:
+            quand = DATES_FICHES.get(page) or date.today().isoformat()
             f.write("  <url>\n"
                     f"    <loc>{SITE_URL}/{page}</loc>\n"
-                    f"    <lastmod>{date.today().isoformat()}</lastmod>\n"
+                    f"    <lastmod>{quand}</lastmod>\n"
                     "    <changefreq>weekly</changefreq>\n"
                     "    <priority>0.6</priority>\n"
                     "  </url>\n")
@@ -3764,9 +3795,21 @@ def ecrire_fiches(combats, bios, profils, fiches, resultats):
 
     infos = charger_json("infos.json")
     infos = infos if isinstance(infos, dict) else {}
+    aujourdhui = date.today().isoformat()
     for nom, chemin in PAGES_COMBATTANTS.items():
         html = page_fiche(nom, bios.get(nom, {}), profils.get(nom, {}),
                           combats, resultats, fiches.get(nom, ""), infos)
+        # fiche inchangee : elle garde sa date dans le sitemap
+        try:
+            with open(chemin, encoding="utf-8") as f:
+                ancien = f.read()
+        except OSError:
+            ancien = None
+        if (ancien is not None and chemin in DATES_SITEMAP
+                and contenu_stable(ancien) == contenu_stable(html)):
+            DATES_FICHES[chemin] = DATES_SITEMAP[chemin]
+        else:
+            DATES_FICHES[chemin] = aujourdhui
         with open(chemin, "w", encoding="utf-8") as f:
             f.write(html)
     if PAGES_COMBATTANTS:
@@ -3831,6 +3874,9 @@ def ajouter_combats_manuels(combats, fiches):
 
 def main():
     print(f"generer_site v{VERSION}")
+    # a lire avant la premiere reecriture du sitemap ci-dessous
+    DATES_SITEMAP.clear()
+    DATES_SITEMAP.update(lire_dates_sitemap())
     ecrire_manifeste()
     ecrire_service_worker()
     ecrire_robots_et_sitemap()
