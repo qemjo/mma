@@ -1737,6 +1737,15 @@
     "methode": "TKO (Knee to the Body)"
   },
   {
+    "combattant": "Amin Bouazza",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Sofiane Ben Fallah",
+    "evenement": "Dynamite MMA 4 - Margarian vs. Loureiro",
+    "date": "2025-11-08",
+    "methode": "KO (Punch)"
+  },
+  {
     "combattant": "Sofiane Bouafia",
     "drapeau": "fr",
     "resultat": "win",
@@ -1953,6 +1962,15 @@
     "methode": "Decision (Unanimous)"
   },
   {
+    "combattant": "Amin Bouazza",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Nasser Boungab",
+    "evenement": "Battle of Saint-Raphael 10 - BOSR 10",
+    "date": "2025-07-19",
+    "methode": "Decision (Unanimous)"
+  },
+  {
     "combattant": "Brice Picaud",
     "drapeau": "mr",
     "resultat": "loss",
@@ -1996,6 +2014,15 @@
     "evenement": "HXMMA 31 - Hexagone x Enfusion 16",
     "date": "2025-06-21",
     "methode": "Decision (Unanimous)"
+  },
+  {
+    "combattant": "Brandon Brachet",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Kevin Robledo",
+    "evenement": "HXMMA 31 - Hexagone x Enfusion 16",
+    "date": "2025-06-21",
+    "methode": "TKO (Punches)"
   },
   {
     "combattant": "Mansour Barnaoui",
@@ -2113,6 +2140,15 @@
     "evenement": "Oktagon MMA - Oktagon 70: Kristofic vs. Humburger",
     "date": "2025-04-26",
     "methode": "Decision (Unanimous)"
+  },
+  {
+    "combattant": "Brandon Brachet",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Nika Kobakhidze",
+    "evenement": "HXMMA 27 - Hexagone MMA 27",
+    "date": "2025-04-25",
+    "methode": "Decision (Split)"
   },
   {
     "combattant": "Michael Aljarouj",

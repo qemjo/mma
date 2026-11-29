@@ -498,5 +498,245 @@
       "round": "3",
       "temps": "5:00"
     }
+  },
+  "Taylor Lapilus": {
+    "url": "https://www.sherdog.com/fighter/Taylor-Lapilus-97337",
+    "surnom": "Double Impact",
+    "naissance": "1992-04-08",
+    "taille_cm": "168",
+    "categorie": "Bantamweight",
+    "equipe": "MMA Factory",
+    "drapeau": "fr",
+    "record": "25-4-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Jake Hadley",
+      "evenement": "Professional Fighters League - PFL Brussels: Habirora vs. Henderson",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Brussels-Habirora-vs-Henderson-111953",
+      "date": "2026-05-23",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Abdoul Abdouraguimov": {
+    "url": "https://www.sherdog.com/fighter/Abdoul-Abdouraguimov-239869",
+    "surnom": "The Lazy King",
+    "naissance": "1995-08-01",
+    "taille_cm": "178",
+    "categorie": "Welterweight",
+    "equipe": "MMA Factory",
+    "drapeau": "fr",
+    "record": "20-1-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Kendly St. Louis",
+      "evenement": "Professional Fighters League - PFL Dubai: Nurmagomedov vs. Davis",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Dubai-Nurmagomedov-vs-Davis-110572",
+      "date": "2026-02-07",
+      "methode": "Decision (Split)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Alex Lohore": {
+    "url": "https://www.sherdog.com/fighter/Alex-Lohore-140477",
+    "surnom": "Da Killa Kid",
+    "naissance": "1989-12-19",
+    "taille_cm": "183",
+    "categorie": "Middleweight",
+    "equipe": "Allrounders MMA",
+    "drapeau": "fr",
+    "record": "26-12-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Rhys McKee",
+      "evenement": "Professional Fighters League - PFL Belfast: Kelly vs. Wilson",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Belfast-Kelly-vs-Wilson-111830",
+      "date": "2026-04-16",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Oualy Tandia": {
+    "url": "https://www.sherdog.com/fighter/Oualy-Tandia-419548",
+    "surnom": "",
+    "naissance": "2002-05-13",
+    "taille_cm": "",
+    "categorie": "Welterweight",
+    "equipe": "US Metro Bizot",
+    "drapeau": "fr",
+    "record": "6-0-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "J.P. Saint Louis",
+      "evenement": "Professional Fighters League - PFL Chicago 2: Carmouche vs. Bishop 2",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Chicago-2-Carmouche-vs-Bishop-2-114222",
+      "date": "2026-10-16",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Ilian Bouafia": {
+    "url": "https://www.sherdog.com/fighter/Ilian-Bouafia-389398",
+    "surnom": "The Gorilla",
+    "naissance": "1996-11-13",
+    "taille_cm": "196",
+    "categorie": "Middleweight",
+    "equipe": "Boxing Squad",
+    "drapeau": "dz",
+    "record": "8-1-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Matthieu Letho Duclos",
+      "evenement": "HXMMA 43 - Hexagone MMA 43",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-43-Hexagone-MMA-43-111603",
+      "date": "2026-04-11",
+      "methode": "TKO (Leg Injury)",
+      "round": "1",
+      "temps": "1:04"
+    }
+  },
+  "Baris Adiguzel": {
+    "url": "https://www.sherdog.com/fighter/Baris-Adiguzel-303643",
+    "surnom": "The Sniper",
+    "naissance": "",
+    "taille_cm": "170",
+    "categorie": "Bantamweight",
+    "equipe": "Boxing Squad",
+    "drapeau": "fr",
+    "record": "10-2-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Gustavo Oliveira",
+      "evenement": "Professional Fighters League - PFL Brussels: Habirora vs. Henderson",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Brussels-Habirora-vs-Henderson-111953",
+      "date": "2026-05-23",
+      "methode": "Submission (Ninja Choke)",
+      "round": "2",
+      "temps": "1:10"
+    }
+  },
+  "Bafode Gassama": {
+    "url": "https://www.sherdog.com/fighter/Bafode-Gassama-432759",
+    "surnom": "Baidoneus",
+    "naissance": "1994-03-13",
+    "taille_cm": "188",
+    "categorie": "Light Heavyweight",
+    "equipe": "MMA Factory",
+    "drapeau": "fr",
+    "record": "4-0-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Lajos Papp",
+      "evenement": "HXMMA 43 - Hexagone MMA 43",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-43-Hexagone-MMA-43-111603",
+      "date": "2026-04-11",
+      "methode": "Decision (Unanimous)",
+      "round": "5",
+      "temps": "5:00"
+    }
+  },
+  "Adam Meskini": {
+    "url": "https://www.sherdog.com/fighter/Adam-Meskini-314001",
+    "surnom": "",
+    "naissance": "1996-07-29",
+    "taille_cm": "175",
+    "categorie": "Featherweight",
+    "equipe": "Old School Academy",
+    "drapeau": "fr",
+    "record": "11-3-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Keweny Lopes",
+      "evenement": "Professional Fighters League - PFL Brussels: Habirora vs. Henderson",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-Brussels-Habirora-vs-Henderson-111953",
+      "date": "2026-05-23",
+      "methode": "Decision (Split)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Brandon Brachet": {
+    "url": "https://www.sherdog.com/fighter/Brandon-Brachet-408415",
+    "surnom": "Snatch",
+    "naissance": "2004-11-28",
+    "taille_cm": "175",
+    "categorie": "Featherweight",
+    "equipe": "Bulgarian Top Team",
+    "drapeau": "fr",
+    "record": "9-1-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Kevin Robledo",
+      "evenement": "HXMMA 31 - Hexagone x Enfusion 16",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-31-Hexagone-x-Enfusion-16-107812",
+      "date": "2025-06-21",
+      "methode": "TKO (Punches)",
+      "round": "1",
+      "temps": "1:17"
+    }
+  },
+  "Zakaria Hamou": {
+    "url": "https://www.sherdog.com/fighter/Zakaria-Hamou-406859",
+    "surnom": "Tarzan",
+    "naissance": "2001-07-13",
+    "taille_cm": "180",
+    "categorie": "Bantamweight",
+    "equipe": "Atch Academy",
+    "drapeau": "fr",
+    "record": "4-0-0",
+    "dernier_combat": {
+      "resultat": "nc",
+      "adversaire": "Abubakar Khasiev",
+      "evenement": "ARES 38 - Zebo vs. Mustafaev",
+      "lien_evenement": "https://www.sherdog.com/events/ARES-38-Zebo-vs-Mustafaev-110571",
+      "date": "2026-01-30",
+      "methode": "No Contest (Accidental Knee to Groin)",
+      "round": "1",
+      "temps": "4:20"
+    }
+  },
+  "Amin Bouazza": {
+    "url": "https://www.sherdog.com/fighter/Amin-Bouazza-429909",
+    "surnom": "",
+    "naissance": "",
+    "taille_cm": "",
+    "categorie": "Featherweight",
+    "equipe": "La Bonne Ecole",
+    "drapeau": "fr",
+    "record": "4-0-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Sofiane Ben Fallah",
+      "evenement": "Dynamite MMA 4 - Margarian vs. Loureiro",
+      "lien_evenement": "https://www.sherdog.com/events/Dynamite-MMA-4-Margarian-vs-Loureiro-109629",
+      "date": "2025-11-08",
+      "methode": "KO (Punch)",
+      "round": "1",
+      "temps": "3:00"
+    }
+  },
+  "Mathilde Aschenbrenner": {
+    "url": "https://www.sherdog.com/fighter/Mathilde-Aschenbrenner-403778",
+    "surnom": "",
+    "naissance": "1997-02-11",
+    "taille_cm": "",
+    "categorie": "Strawweight",
+    "equipe": "NR Fight",
+    "drapeau": "fr",
+    "record": "3-0-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Diana Muzychenko",
+      "evenement": "HXMMA 41 - Hexagone MMA 41",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-41-Hexagone-MMA-41-110652",
+      "date": "2026-03-06",
+      "methode": "Submission (Peruvian Necktie)",
+      "round": "1",
+      "temps": "0:33"
+    }
   }
 }
