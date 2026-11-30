@@ -154,7 +154,7 @@ COMBATTANTS = [
     "Vincent Yerly",
     "Morgane Dehaye",
     "Wael Kambouche",
-    "Akhmad Amaev",
+    "Akhmed Amaev",
     "Mahamadou Soukouna",
     "Elie Caille",
     "Adama Diop",
@@ -228,7 +228,7 @@ FICHES_MANUELLES = {
     "Vincent Yerly": "https://www.sherdog.com/fighter/Vincent-Yerly-381095",
     "Morgane Dehaye": "https://www.sherdog.com/fighter/Morgane-Dehaye-307669",
     "Wael Kambouche": "https://www.sherdog.com/fighter/Wael-Kambouche-422666",
-    "Akhmad Amaev": "https://www.sherdog.com/fighter/Akhmad-Amaev-338675",
+    "Akhmed Amaev": "https://www.sherdog.com/fighter/Akhmed-Amaev-338675",
     "Mahamadou Soukouna": "https://www.sherdog.com/fighter/Mahamadou-Soukouna-419767",
     "Elie Caille": "https://www.sherdog.com/fighter/Elie-Caille-398905",
     "Jean Magny": "https://www.sherdog.com/fighter/Jean-Magny-409015",
@@ -418,9 +418,19 @@ def lire_historique(soup, nom_suivi, drapeau, limite=2):
     return releves
 
 
+def id_fiche(chemin):
+    """Numero Sherdog en fin d'adresse (/fighter/Nom-Prenom-338675 -> 338675).
+
+    Sherdog change parfois l'orthographe dans l'adresse (Akhmad -> Akhmed)
+    mais jamais le numero : on compare donc les numeros, pas les adresses.
+    """
+    m = re.search(r"-(\d+)/?$", chemin or "")
+    return m.group(1) if m else (chemin or "")
+
+
 def lire_combat_a_venir(url, nom_suivi):
     """Lit le bloc Upcoming Fights d'une fiche combattant."""
-    chemin_suivi = url.replace(BASE, "")
+    id_suivi = id_fiche(url)
     soup = recuperer(url)
     if soup is None:
         return "ERREUR", []
@@ -460,11 +470,11 @@ def lire_combat_a_venir(url, nom_suivi):
         lien = bloc_f.select_one('a[href^="/fighter/"]')
         chemin = lien["href"] if lien else ""
 
-        if chemin and chemin != chemin_suivi:
+        if chemin and id_fiche(chemin) != id_suivi:
             adversaire = balise_nom.get_text(strip=True) if balise_nom else "?"
             url_adversaire = BASE + chemin
             record_adversaire = balise_record.get_text(strip=True) if balise_record else ""
-        elif chemin == chemin_suivi:
+        elif chemin:
             record_suivi = balise_record.get_text(strip=True) if balise_record else ""
 
     lien_event = bloc.select_one("a.card_button")
@@ -542,7 +552,7 @@ def detecter_titres(resultats, cache):
             if not chemin:
                 continue
 
-            el = soup.select_one(f'a[href="{chemin}"]')
+            el = soup.select_one(f'a[href^="/fighter/"][href$="-{id_fiche(chemin)}"]')
             if el is None:
                 continue
 
@@ -599,6 +609,28 @@ def detecter_changements(anciens, nouveaux):
         return (normaliser(c.get("combattant", "")) + " vs "
                 + normaliser(c.get("adversaire", "")))
 
+    # Si un nom change (liste corrigee, orthographe Sherdog modifiee), on
+    # reconnait le duel grace au numero des fiches : sinon l'ancien nom
+    # passerait pour un combat annule.
+    noms_suivis = {}
+    noms_adversaires = {}
+    for c in nouveaux:
+        if c.get("url_suivi"):
+            noms_suivis[id_fiche(c["url_suivi"])] = c.get("combattant", "")
+        if c.get("url_adversaire") and c.get("adversaire"):
+            noms_adversaires[id_fiche(c["url_adversaire"])] = c["adversaire"]
+
+    def actualiser(c):
+        c = dict(c)
+        if c.get("url_suivi") and id_fiche(c["url_suivi"]) in noms_suivis:
+            c["combattant"] = noms_suivis[id_fiche(c["url_suivi"])]
+        if (c.get("url_adversaire")
+                and id_fiche(c["url_adversaire"]) in noms_adversaires):
+            c["adversaire"] = noms_adversaires[id_fiche(c["url_adversaire"])]
+        return c
+
+    anciens = [actualiser(c) for c in anciens]
+
     dates_par_duel = {}
     for c in nouveaux:
         dates_par_duel.setdefault(cle_duel(c), set()).add(c.get("date", ""))
@@ -610,6 +642,7 @@ def detecter_changements(anciens, nouveaux):
                 changements = json.load(f)
         except ValueError:
             changements = []
+    changements = [actualiser(m) for m in changements]
 
     # menage dans la memoire existante
     limite_report = (date.today() - timedelta(days=15)).isoformat()
