@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mmaradar.fr/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,6 +15,12 @@
   <url>
     <loc>https://mmaradar.fr/combattants/adam-meskini.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mmaradar.fr/combattants/akhmed-amaev.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -73,6 +79,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mmaradar.fr/combattants/benoit-saint-denis.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mmaradar.fr/combattants/bilal-bakhouche-chareuf.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -91,6 +103,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mmaradar.fr/combattants/damien-lapilus.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mmaradar.fr/combattants/davy-gallon.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -99,6 +117,12 @@
   <url>
     <loc>https://mmaradar.fr/combattants/hugo-deux.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mmaradar.fr/combattants/hugo-guillon.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -163,6 +187,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mmaradar.fr/combattants/michael-aljarouj.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mmaradar.fr/combattants/modibo-diakite.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -187,6 +217,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mmaradar.fr/combattants/robert-valentin.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mmaradar.fr/combattants/souheil-kaouchen.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -200,13 +236,19 @@
   </url>
   <url>
     <loc>https://mmaradar.fr/combattants/taylor-lapilus.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mmaradar.fr/combattants/theo-ulrich.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mmaradar.fr/combattants/vincent-del-guerra.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

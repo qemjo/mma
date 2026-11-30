@@ -4,12 +4,12 @@ PRODID:-//MMA Radar//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-16-ares-47@mmaradar.fr
-DTSTAMP:20261129T123111Z
+DTSTAMP:20261130T081202Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ARES 47
 LOCATION:Marseille Sports Palace\, Marseille\, France
-DESCRIPTION:Walid Masmoudi vs Ghiles Oudelha\nAkhmad Amaev vs Sami Yahia\n
+DESCRIPTION:Walid Masmoudi vs Ghiles Oudelha\nAkhmed Amaev vs Sami Yahia\n
  Vincent del Guerra vs Chequina Noso Pedro\nhttps://www.sherdog.com/events
  /ARES-47-Masmoudi-vs-Oudelha-115377
 BEGIN:VALARM

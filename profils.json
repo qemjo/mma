@@ -316,7 +316,7 @@
       "date": "2026-11-27",
       "methode": "Submission (Anaconda Choke)",
       "round": "3",
-      "temps": "1:46"
+      "temps": "1:45"
     }
   },
   "Tamerlan Albiekov": {
@@ -737,6 +737,146 @@
       "methode": "Submission (Peruvian Necktie)",
       "round": "1",
       "temps": "0:33"
+    }
+  },
+  "Damien Lapilus": {
+    "url": "https://www.sherdog.com/fighter/Damien-Lapilus-87477",
+    "surnom": "Walking Dead",
+    "naissance": "1988-05-22",
+    "taille_cm": "173",
+    "categorie": "Lightweight",
+    "equipe": "MMA Factory",
+    "drapeau": "fr",
+    "record": "23-15-3",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Ryan Eren Agbo",
+      "evenement": "HXMMA 45 - Hexagone MMA 45",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-45-Hexagone-MMA-45-111387",
+      "date": "2026-06-12",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Akhmed Amaev": {
+    "url": "https://www.sherdog.com/fighter/Akhmed-Amaev-338675",
+    "surnom": "The Legend",
+    "naissance": "2003-02-08",
+    "taille_cm": "178",
+    "categorie": "Flyweight",
+    "equipe": "",
+    "drapeau": "ru",
+    "record": "6-0-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Luke Shanks",
+      "evenement": "ARES 43 - O'Connor vs. Diatta",
+      "lien_evenement": "https://www.sherdog.com/events/ARES-43-OConnor-vs-Diatta-112452",
+      "date": "2026-09-25",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Vincent del Guerra": {
+    "url": "https://www.sherdog.com/fighter/Vincent-del-Guerra-57907",
+    "surnom": "The Warrior",
+    "naissance": "1990-02-23",
+    "taille_cm": "175",
+    "categorie": "Middleweight",
+    "equipe": "MK Legion",
+    "drapeau": "fr",
+    "record": "35-22-1",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Mailton Azevedo",
+      "evenement": "Super League MMA 7 - To the Next Level",
+      "lien_evenement": "https://www.sherdog.com/events/Super-League-MMA-7-To-the-Next-Level-108529",
+      "date": "2025-12-13",
+      "methode": "TKO (Punches)",
+      "round": "1",
+      "temps": "2:08"
+    }
+  },
+  "Robert Valentin": {
+    "url": "https://www.sherdog.com/fighter/Robert-Valentin-241133",
+    "surnom": "Robzilla",
+    "naissance": "1995-03-31",
+    "taille_cm": "188",
+    "categorie": "Middleweight",
+    "equipe": "Fight Move Academy",
+    "drapeau": "ch",
+    "record": "12-6-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Dusko Todorovic",
+      "evenement": "UFC Fight Night 283 - Medic vs. Rodriguez",
+      "lien_evenement": "https://www.sherdog.com/events/UFC-Fight-Night-283-Medic-vs-Rodriguez-112723",
+      "date": "2026-08-01",
+      "methode": "Submission (Guillotine Choke)",
+      "round": "1",
+      "temps": "4:14"
+    }
+  },
+  "Michael Aljarouj": {
+    "url": "https://www.sherdog.com/fighter/Michael-Aljarouj-250049",
+    "surnom": "The Soldier",
+    "naissance": "1997-08-21",
+    "taille_cm": "168",
+    "categorie": "Flyweight",
+    "equipe": "Old School Academy",
+    "drapeau": "fr",
+    "record": "13-4-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Fabia Sintes",
+      "evenement": "UFC Fight Night 287 - Hooker vs. Parnasse",
+      "lien_evenement": "https://www.sherdog.com/events/UFC-Fight-Night-287-Hooker-vs-Parnasse-113189",
+      "date": "2026-09-05",
+      "methode": "Decision (Unanimous)",
+      "round": "3",
+      "temps": "5:00"
+    }
+  },
+  "Hugo Guillon": {
+    "url": "https://www.sherdog.com/fighter/Hugo-Guillon-376012",
+    "surnom": "The White Walker",
+    "naissance": "1997-04-12",
+    "taille_cm": "193",
+    "categorie": "Middleweight",
+    "equipe": "La Bonne Ecole",
+    "drapeau": "fr",
+    "record": "7-2-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Luis Hernandez",
+      "evenement": "Dana White's Contender Series - Contender Series 2026: Week 6",
+      "lien_evenement": "https://www.sherdog.com/events/Dana-Whites-Contender-Series-Contender-Series-2026-Week-6-112632",
+      "date": "2026-09-15",
+      "methode": "Submission (Rear-Naked Choke)",
+      "round": "2",
+      "temps": "1:01"
+    }
+  },
+  "Benoit Saint Denis": {
+    "url": "https://www.sherdog.com/fighter/Benoit-St-Denis-317103",
+    "surnom": "God of War",
+    "naissance": "1995-12-18",
+    "taille_cm": "180",
+    "categorie": "Lightweight",
+    "equipe": "CYFIT",
+    "drapeau": "fr",
+    "record": "17-4-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Paddy Pimblett",
+      "evenement": "UFC 329 - McGregor vs. Holloway 2",
+      "lien_evenement": "https://www.sherdog.com/events/UFC-329-McGregor-vs-Holloway-2-111889",
+      "date": "2026-07-11",
+      "methode": "Technical Submission (Peruvian Necktie)",
+      "round": "1",
+      "temps": "0:52"
     }
   }
 }
