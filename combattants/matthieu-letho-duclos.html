@@ -654,16 +654,82 @@
     background: url('../fond.jpg') center / cover no-repeat;
     opacity: 0.14;
   }
+
+  /* portrait (si portraits/<fiche>.jpg existe), un clic l'ouvre en grand */
+  .portrait-btn { padding: 0; border: 0; background: none; cursor: zoom-in;
+    line-height: 0; }
+  .portrait-btn:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
+  .portrait { display: block; object-fit: cover; background: var(--bar); }
+  dialog.portrait-grand { padding: 0; border: 1px solid var(--or);
+    border-radius: 14px; background: var(--bar); width: min(90vw, 520px);
+    cursor: zoom-out; }
+  dialog.portrait-grand img { display: block; width: 100%; height: auto;
+    border-radius: 14px; }
+  dialog.portrait-grand::backdrop { background: rgba(0,0,0,0.82); }
+
+  /* "haut" : carre au-dessus du nom */
+  header.fiche--haut .portrait-btn { display: block; margin: 0 auto 1rem;
+    border-radius: 14px; }
+  header.fiche--haut .portrait { width: 180px; height: 180px;
+    border-radius: 14px; border: 1px solid var(--bord);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+  @media (max-width: 520px) {
+    header.fiche--haut .portrait { width: 140px; height: 140px; }
+  }
+
+  /* "rond" : rond a cote du nom */
+  header.fiche--rond { display: flex; align-items: center;
+    justify-content: center; gap: 1.2rem; }
+  header.fiche--rond .portrait-btn { flex: none; border-radius: 50%; }
+  header.fiche--rond .record { white-space: nowrap; }
+  header.fiche--rond .portrait { width: 120px; height: 120px;
+    border-radius: 50%; border: 2px solid var(--or); }
+  @media (max-width: 520px) {
+    header.fiche--rond { gap: 0.8rem; }
+    header.fiche--rond .portrait { width: 84px; height: 84px; }
+  }
+  @media (max-width: 380px) {
+    header.fiche--rond { gap: 0.7rem; }
+    header.fiche--rond h1 { font-size: 1.75rem; }
+    header.fiche--rond .portrait { width: 68px; height: 68px; }
+  }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Matthieu Letho Duclos", "url": "https://mmaradar.fr/combattants/matthieu-letho-duclos.html", "jobTitle": "Combattant de MMA", "birthDate": "1995-04-04", "nationality": {"@type": "Country", "name": "France"}, "sameAs": ["https://www.sherdog.com/fighter/Matthieu-Letho-Duclos-350789", "https://www.tapology.com/fightcenter/fighters/239830-matthieu-letho", "https://www.instagram.com/matthieu_lethoduclos/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Matthieu Letho Duclos", "url": "https://mmaradar.fr/combattants/matthieu-letho-duclos.html", "jobTitle": "Combattant de MMA", "birthDate": "1995-04-04", "nationality": {"@type": "Country", "name": "France"}, "sameAs": ["https://www.sherdog.com/fighter/Matthieu-Letho-Duclos-350789", "https://www.tapology.com/fightcenter/fighters/239830-matthieu-letho", "https://www.instagram.com/matthieu_lethoduclos/"], "image": "https://mmaradar.fr/portraits/matthieu-letho-duclos.jpg"}</script>
 </head>
 <body>
 <div class="wrap">
   <p class="haut"><a class="retour" href="../index.html">&larr; Tous les prochains combats</a></p>
-  <header class="fiche">
+  <header class="fiche fiche--rond"><button class="portrait-btn" type="button" aria-label="Agrandir le portrait" onclick="document.getElementById('portrait-grand').showModal()" data-umami-event="Portrait agrandi" data-umami-event-combattant="Matthieu Letho Duclos"><img class="portrait" src="../portraits/matthieu-letho-duclos.jpg?v=7f30ebe1" alt="Portrait de Matthieu Letho Duclos" width="120" height="120"></button><dialog class="portrait-grand" id="portrait-grand" onclick="this.close()"><img src="../portraits/matthieu-letho-duclos.jpg?v=7f30ebe1" alt="Portrait de Matthieu Letho Duclos" width="600" height="600" loading="lazy"></dialog><div>
     <h1>Matthieu Letho Duclos</h1>
     <p class="surnom"><span class="record">11-3-0</span></p>
-  </header>
+  </div></header><script>
+(function () {
+  var tete = document.querySelector("header.fiche--rond");
+  if (!tete) return;
+  var h = tete.querySelector("h1"), rond = tete.querySelector(".portrait-btn");
+  if (!h || !rond) return;
+  var MINI = 16;
+  function ajuster() {
+    h.style.fontSize = "";
+    h.style.whiteSpace = "nowrap";
+    var ecart = parseFloat(getComputedStyle(tete).columnGap) || 0;
+    var dispo = tete.clientWidth - rond.offsetWidth - ecart;
+    if (h.scrollWidth <= dispo) return;              // tient deja : on ne touche a rien
+    var taille = parseFloat(getComputedStyle(h).fontSize);
+    taille = Math.floor(taille * dispo / h.scrollWidth * 2) / 2;
+    while (taille >= MINI) {
+      h.style.fontSize = taille + "px";
+      if (h.scrollWidth <= dispo) return;
+      taille -= 0.5;
+    }
+    h.style.fontSize = "";                            // trop long : deux lignes
+    h.style.whiteSpace = "";
+  }
+  ajuster();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajuster);
+  window.addEventListener("resize", ajuster);
+})();
+</script>
 
   <p class="boutons"><a class="bouton" href="https://www.sherdog.com/fighter/Matthieu-Letho-Duclos-350789" target="_blank" rel="noopener" data-umami-event="Sherdog depuis fiche" data-umami-event-combattant="Matthieu Letho Duclos">Sherdog<span class="fleche"> &rarr;</span></a><a class="bouton" href="https://www.tapology.com/fightcenter/fighters/239830-matthieu-letho" target="_blank" rel="noopener" data-umami-event="Tapology depuis fiche" data-umami-event-combattant="Matthieu Letho Duclos">Tapology<span class="fleche"> &rarr;</span></a><a class="bouton" href="https://www.instagram.com/matthieu_lethoduclos/" target="_blank" rel="noopener" data-umami-event="Instagram depuis fiche" data-umami-event-combattant="Matthieu Letho Duclos">Instagram<span class="fleche"> &rarr;</span></a></p>
 
@@ -714,7 +780,7 @@
           <span class="ev__avec-label">AVEC&nbsp;: </span>
           <span class="ev__avec-noms">Matthieu Letho Duclos</span>
         </span></span>
-        <span class="ck"><span class="jchip jchip--hot">J-5</span></span>
+        <span class="ck"><span class="jchip jchip--hot">J-4</span></span>
         <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
       </summary>
       <div class="ev__body">
@@ -728,7 +794,7 @@
         </div>
         </div>
         <div class="ev__foot">
-          <span class="ev__gauche"></span>
+          <span class="ev__gauche"><span class="ev__diffusion">16h&nbsp;: <a href="https://www.twitch.tv/rmcsport" target="_blank" rel="noopener">Prelims Twitch</a><br>20h30&nbsp;: RMC Sport 1</span></span>
           <span class="ev__actions"><a href="https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
         </div>
       </div>
