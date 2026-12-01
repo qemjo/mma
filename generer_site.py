@@ -12,6 +12,7 @@ Fichiers optionnels a cote du script :
                  tu n'as qu'a remplir les champs vides)
 """
 
+import hashlib
 import json
 import os
 import re
@@ -2736,7 +2737,7 @@ def construire_html(mois_groupes, fiches, infos, total, resultats):
 VOTES_ACTIFS = False
 VOTES_DEMO = True
 
-VERSION = 113
+VERSION = 114
 
 
 def ecrire_manifeste():
@@ -2916,6 +2917,87 @@ FICHE_AVEC_COMBATS = False
 
 RESULTATS_FR = {"win": "Victoire", "loss": "Défaite", "draw": "Match nul",
                 "nc": "Sans décision", "no contest": "Sans décision"}
+
+# Place du portrait sur les fiches : "haut" = carre au-dessus du nom,
+# "rond" = rond a cote du nom. Dans les deux cas un clic l'agrandit.
+PORTRAIT_PLACEMENT = "rond"
+
+# Rond a cote du nom : un nom trop long pour tenir sur une ligne a cote
+# du portrait est reduit, juste ce qu'il faut. Les noms qui tiennent ne
+# bougent pas. Sous NOM_TAILLE_MINI pixels, on garde plutot deux lignes.
+NOM_TAILLE_MINI = 16
+
+JS_AJUSTER_NOM = r"""<script>
+(function () {
+  var tete = document.querySelector("header.fiche--rond");
+  if (!tete) return;
+  var h = tete.querySelector("h1"), rond = tete.querySelector(".portrait-btn");
+  if (!h || !rond) return;
+  var MINI = MINI_ICI;
+  function ajuster() {
+    h.style.fontSize = "";
+    h.style.whiteSpace = "nowrap";
+    var ecart = parseFloat(getComputedStyle(tete).columnGap) || 0;
+    var dispo = tete.clientWidth - rond.offsetWidth - ecart;
+    if (h.scrollWidth <= dispo) return;              // tient deja : on ne touche a rien
+    var taille = parseFloat(getComputedStyle(h).fontSize);
+    taille = Math.floor(taille * dispo / h.scrollWidth * 2) / 2;
+    while (taille >= MINI) {
+      h.style.fontSize = taille + "px";
+      if (h.scrollWidth <= dispo) return;
+      taille -= 0.5;
+    }
+    h.style.fontSize = "";                            // trop long : deux lignes
+    h.style.whiteSpace = "";
+  }
+  ajuster();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajuster);
+  window.addEventListener("resize", ajuster);
+})();
+</script>""".replace("MINI_ICI", str(NOM_TAILLE_MINI))
+
+
+CSS_PORTRAIT = """
+  /* portrait (si portraits/<fiche>.jpg existe), un clic l'ouvre en grand */
+  .portrait-btn { padding: 0; border: 0; background: none; cursor: zoom-in;
+    line-height: 0; }
+  .portrait-btn:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
+  .portrait { display: block; object-fit: cover; background: var(--bar); }
+  dialog.portrait-grand { padding: 0; border: 1px solid var(--or);
+    border-radius: 14px; background: var(--bar); width: min(90vw, 520px);
+    cursor: zoom-out; }
+  dialog.portrait-grand img { display: block; width: 100%; height: auto;
+    border-radius: 14px; }
+  dialog.portrait-grand::backdrop { background: rgba(0,0,0,0.82); }
+
+  /* "haut" : carre au-dessus du nom */
+  header.fiche--haut .portrait-btn { display: block; margin: 0 auto 1rem;
+    border-radius: 14px; }
+  header.fiche--haut .portrait { width: 180px; height: 180px;
+    border-radius: 14px; border: 1px solid var(--bord);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+  @media (max-width: 520px) {
+    header.fiche--haut .portrait { width: 140px; height: 140px; }
+  }
+
+  /* "rond" : rond a cote du nom */
+  header.fiche--rond { display: flex; align-items: center;
+    justify-content: center; gap: 1.2rem; }
+  header.fiche--rond .portrait-btn { flex: none; border-radius: 50%; }
+  header.fiche--rond .record { white-space: nowrap; }
+  header.fiche--rond .portrait { width: 120px; height: 120px;
+    border-radius: 50%; border: 2px solid var(--or); }
+  @media (max-width: 520px) {
+    header.fiche--rond { gap: 0.8rem; }
+    header.fiche--rond .portrait { width: 84px; height: 84px; }
+  }
+  @media (max-width: 380px) {
+    header.fiche--rond { gap: 0.7rem; }
+    header.fiche--rond h1 { font-size: 1.75rem; }
+    header.fiche--rond .portrait { width: 68px; height: 68px; }
+  }
+"""
+
 
 CSS_FICHE = """
   :root {
@@ -3478,6 +3560,34 @@ def page_fiche(nom, bio, profil, combats, resultats, url_sherdog, infos=None):
         personne.setdefault("sameAs", []).append(url_wiki)
         jsonld = json.dumps(personne, ensure_ascii=False).replace("</", "<\\/")
     bloc_boutons = '\n  <p class="boutons">' + "".join(boutons) + '</p>\n'
+
+    # portrait : portraits/<nom-de-la-fiche>.jpg, ajoute seulement s'il existe
+    fichier_portrait = os.path.join(
+        "portraits", os.path.basename(chemin)[:-len(".html")] + ".jpg")
+    portrait_html = ""
+    classe_tete = "fiche"
+    if os.path.isfile(fichier_portrait):
+        with open(fichier_portrait, "rb") as f:
+            empreinte = hashlib.md5(f.read()).hexdigest()[:8]
+        src = f"../{fichier_portrait}?v={empreinte}"
+        alt = echapper(f"Portrait de {affichage}")
+        rond = PORTRAIT_PLACEMENT == "rond"
+        classe_tete = "fiche fiche--rond" if rond else "fiche fiche--haut"
+        portrait_html = (
+            f'<button class="portrait-btn" type="button" aria-label="Agrandir le portrait" '
+            f'onclick="document.getElementById(\'portrait-grand\').showModal()" '
+            f'data-umami-event="Portrait agrandi" '
+            f'data-umami-event-combattant="{echapper(affichage)}">'
+            f'<img class="portrait" src="{src}" alt="{alt}" '
+            f'width="{120 if rond else 180}" height="{120 if rond else 180}"></button>'
+            f'<dialog class="portrait-grand" id="portrait-grand" onclick="this.close()">'
+            f'<img src="{src}" alt="{alt}" width="600" height="600" loading="lazy"></dialog>')
+        personne["image"] = f"{SITE_URL}/{fichier_portrait}"
+        if rond:
+            # a cote du rond la ligne est etroite : guillemets colles au
+            # pseudo, pour qu'ils ne se retrouvent pas seuls a la ligne
+            surnom_html = surnom_html.replace("« ", "«&nbsp;").replace(" »", "&nbsp;»")
+        jsonld = json.dumps(personne, ensure_ascii=False).replace("</", "<\\/")
     bloc_suivre = bloc_suivi(chemin, affichage)
     css_fond = (CSS_FOND.replace("url('fond.jpg')", "url('../fond.jpg')")
                 if os.path.exists("fond.jpg") else "")
@@ -3511,15 +3621,15 @@ def page_fiche(nom, bio, profil, combats, resultats, url_sherdog, infos=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>{CSS_FICHE}{CSS_CARTE_FICHE}{css_fond}</style>
+<style>{CSS_FICHE}{CSS_CARTE_FICHE}{css_fond}{CSS_PORTRAIT if portrait_html else ''}</style>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body>
 <div class="wrap">
   <p class="haut"><a class="retour" href="../index.html">&larr; Tous les prochains combats</a></p>
-  <header class="fiche">
+  <header class="{classe_tete}">{portrait_html}{'<div>' if classe_tete.endswith('rond') else ''}
     <h1>{echapper(titre_fiche)}{flag_titre}</h1>{surnom_html}
-  </header>
+  {'</div>' if classe_tete.endswith('rond') else ''}</header>{JS_AJUSTER_NOM if classe_tete.endswith('rond') else ''}
 {bloc_boutons}{bloc_suivre}{bloc_combats}
   <div class="colonnes">{bloc_infos}
   <section class="bloc bio">

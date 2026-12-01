@@ -695,6 +695,13 @@ def detecter_changements(anciens, nouveaux):
 
 def main():
     cache = charger_cache()
+    # on retire les noms qui ne sont plus suivis (ancienne orthographe, retrait)
+    retires = [n for n in cache if n not in COMBATTANTS]
+    if retires:
+        for n in retires:
+            del cache[n]
+        sauver_cache(cache)
+        print("Retires de fighters.json : " + ", ".join(retires))
     resultats = []
     recents = []
     introuvables = []
