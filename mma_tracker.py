@@ -166,6 +166,9 @@ COMBATTANTS = [
     "Tamerlan Albiekov",
     "Brandon Brachet",
     "Amin Bouazza",
+    "Clement Giordanengo",
+    "Sami Yahia",
+    "Elias Boudegzdame",
 ]
 
 # ---------------------------------------------------------------
@@ -237,6 +240,9 @@ FICHES_MANUELLES = {
     "Tamerlan Albiekov": "https://www.sherdog.com/fighter/Tamerlan-Albiekov-366417",
     "Brandon Brachet": "https://www.sherdog.com/fighter/Brandon-Brachet-408415",
     "Amin Bouazza": "https://www.sherdog.com/fighter/Amin-Bouazza-429909",
+    "Clement Giordanengo": "https://www.sherdog.com/fighter/Clement-Giordanengo-266423",
+    "Sami Yahia": "https://www.sherdog.com/fighter/Sami-Yahia-238875",
+    "Elias Boudegzdame": "https://www.sherdog.com/fighter/Elias-Boudegzdame-105587",
 }
 
 BASE = "https://www.sherdog.com"

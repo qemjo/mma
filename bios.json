@@ -176,7 +176,7 @@
     "instagram": "https://www.instagram.com/davygallon/",
     "wikipedia": "https://fr.wikipedia.org/wiki/Davy_Gallon",
     "nom_complet": "?",
-    "bio": "Originaire de Caen, Davy Gallon est un ancien judoka de niveau national. Il passe professionnel en MMA en 2011. En 2019, il met KO l'ancien combattant de l'UFC Ross Pearson d'un coup de pied retourné, un finish qui fait le tour du monde. Il passe ensuite par le Bellator de 2021 à 2023, puis par le KSW. En 2026, il atteint la finale du tournoi des poids légers à 100 000 € de l'Hexagone MMA, après avoir battu à la décision le champion de l'organisation, Wilson Varela."
+    "bio": "Originaire de Caen, Davy Gallon est un ancien judoka de niveau national. Il passe professionnel en MMA en 2011. En 2019, il met KO l'ancien combattant de l'UFC Ross Pearson d'un coup de pied retourné, un finish qui fait le tour du monde. Il passe ensuite par le Bellator de 2021 à 2023, puis par le KSW. En 2026, il remporte la finale du tournoi des poids légers à 100 000 € de l'Hexagone MMA face à Théo Ulrich."
   },
   "Theo Ulrich": {
     "naissance": "2001",
@@ -559,5 +559,42 @@
     "wikipedia": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Saint_Denis",
     "nom_complet": "Benoît Saint-Denis",
     "bio": "Fils d'un officier de l'armée de terre, Benoît Saint Denis commence le judo à 8 ans, jusqu'à la ceinture noire. Engagé au 1er RPIMa, une unité des forces spéciales, il découvre en 2017, près de son régiment à Bayonne, le jiu-jitsu brésilien et le MMA, qu'il pratique d'abord pour améliorer son combat rapproché. Il quitte l'armée en 2019 pour passer professionnel et signe à l'UFC en 2021. Il fait partie des premiers Français à avoir atteint le top 5 du classement de l'organisation."
+  },
+  "Clement Giordanengo": {
+    "naissance": "1997",
+    "taille": "?",
+    "surnom": "T-Rex",
+    "nationalite": "fr",
+    "team": "Team Vulcan (Clermont-Ferrand)",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/169598-clement-giordanengo",
+    "instagram": "https://www.instagram.com/letrexencage/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Clément Giordanengo grandit sur les terrains de rugby avant de se tourner vers les sports de combat à 16 ans, avec une idée en tête dès le départ : faire du MMA. Il commence par la lutte, puis passe au jiu-jitsu brésilien, au grappling et au pancrace, pour apprendre chaque discipline avant de les mélanger. Il décroche un podium aux championnats de France de lutte libre et remporte plusieurs combats en boxe anglaise, puis passe professionnel en 2017 et rejoint l'Hexagone MMA en 2024. Longtemps plus à l'aise dans la lutte et au sol, il retravaille sa boxe pour devenir un combattant complet. Il se décrit comme « celui qui ne s'arrête jamais », un combattant qui mise sur le cardio et l'intensité."
+  },
+  "Sami Yahia": {
+    "naissance": "1995-06-20",
+    "taille": "?",
+    "surnom": "?",
+    "nationalite": "fr",
+    "team": "Team Evolution (Marseille)",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/143328-sami-yahia",
+    "instagram": "https://www.instagram.com/sami_yahiaa/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Marseillais, Sami Yahia commence les arts martiaux à 8 ans par le yoseikan budo, avec lequel il décroche un titre européen en équipe de France. Il touche ensuite au K1, à la boxe thaï, au sambo, à la boxe anglaise et au sanda, avant de faire ses débuts professionnels en MMA en 2016. Redoutable au sol, il gagne une bonne partie de ses combats par soumission."
+  },
+  "Elias Boudegzdame": {
+    "naissance": "?",
+    "taille": "?",
+    "surnom": "?",
+    "nationalite": "fr, dz",
+    "team": "La Bonne École (Montpellier)",
+    "coach": "Amine Boudegzdame",
+    "tapology": "https://www.tapology.com/fightcenter/fighters/53723-elias-boudegzdame",
+    "instagram": "https://www.instagram.com/eliassmilemma/",
+    "wikipedia": "?",
+    "nom_complet": "?",
+    "bio": "Originaire de Boumerdès, en Algérie, et basé à Montpellier, Elias Boudegzdame découvre le MMA grâce à son grand frère Amine, qui devient son entraîneur. Il passe professionnel dès 2012 et se fait connaître comme un spécialiste de la soumission. En 2017, il devient le premier champion des poids plumes du Brave CF en battant l'ancien combattant de l'UFC Masio Fullen. Il passe ensuite par l'UAE Warriors, l'ARES et le PFL, toujours sous les couleurs de l'Algérie. On le surnomme « Smile », pour son sourire."
   }
 }
