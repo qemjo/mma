@@ -878,5 +878,65 @@
       "round": "1",
       "temps": "0:52"
     }
+  },
+  "Clement Giordanengo": {
+    "url": "https://www.sherdog.com/fighter/Clement-Giordanengo-266423",
+    "surnom": "",
+    "naissance": "",
+    "taille_cm": "",
+    "categorie": "Middleweight",
+    "equipe": "Team Vulcan",
+    "drapeau": "fr",
+    "record": "7-2-0",
+    "dernier_combat": {
+      "resultat": "loss",
+      "adversaire": "Norbert Novenyi Jr.",
+      "evenement": "HXMMA 42 - Hexagone MMA 42",
+      "lien_evenement": "https://www.sherdog.com/events/HXMMA-42-Hexagone-MMA-42-111566",
+      "date": "2026-03-26",
+      "methode": "TKO (Punches)",
+      "round": "1",
+      "temps": "4:38"
+    }
+  },
+  "Sami Yahia": {
+    "url": "https://www.sherdog.com/fighter/Sami-Yahia-238875",
+    "surnom": "The Sayajin",
+    "naissance": "1995-06-20",
+    "taille_cm": "163",
+    "categorie": "Bantamweight",
+    "equipe": "Evolution MMA",
+    "drapeau": "fr",
+    "record": "14-6-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Philippe Salmon",
+      "evenement": "SN - Stars Night 2026",
+      "lien_evenement": "https://www.sherdog.com/events/SN-Stars-Night-2026-111746",
+      "date": "2026-02-07",
+      "methode": "TKO (Punches)",
+      "round": "3",
+      "temps": "1:30"
+    }
+  },
+  "Elias Boudegzdame": {
+    "url": "https://www.sherdog.com/fighter/Elias-Boudegzdame-105587",
+    "surnom": "Smile",
+    "naissance": "1993-10-17",
+    "taille_cm": "178",
+    "categorie": "Featherweight",
+    "equipe": "La Bonne Ecole",
+    "drapeau": "fr",
+    "record": "21-9-0",
+    "dernier_combat": {
+      "resultat": "win",
+      "adversaire": "Hussein Salem",
+      "evenement": "Professional Fighters League - PFL MENA 10: Saudi Arabia",
+      "lien_evenement": "https://www.sherdog.com/events/Professional-Fighters-League-PFL-MENA-10-Saudi-Arabia-112828",
+      "date": "2026-07-10",
+      "methode": "Technical Submission (Triangle Choke)",
+      "round": "1",
+      "temps": "2:55"
+    }
   }
 }

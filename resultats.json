@@ -711,6 +711,15 @@
     "methode": "Submission (Face Crank)"
   },
   {
+    "combattant": "Elias Boudegzdame",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Hussein Salem",
+    "evenement": "Professional Fighters League - PFL MENA 10: Saudi Arabia",
+    "date": "2026-07-10",
+    "methode": "Technical Submission (Triangle Choke)"
+  },
+  {
     "combattant": "Nell Ariano",
     "drapeau": "fr",
     "resultat": "win",
@@ -1323,6 +1332,15 @@
     "methode": "Decision (Unanimous)"
   },
   {
+    "combattant": "Clement Giordanengo",
+    "drapeau": "fr",
+    "resultat": "loss",
+    "adversaire": "Norbert Novenyi Jr.",
+    "evenement": "HXMMA 42 - Hexagone MMA 42",
+    "date": "2026-03-26",
+    "methode": "TKO (Punches)"
+  },
+  {
     "combattant": "Oumar Sy",
     "drapeau": "fr",
     "resultat": "loss",
@@ -1431,6 +1449,15 @@
     "methode": "Decision (Unanimous)"
   },
   {
+    "combattant": "Sami Yahia",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Philippe Salmon",
+    "evenement": "SN - Stars Night 2026",
+    "date": "2026-02-07",
+    "methode": "TKO (Punches)"
+  },
+  {
     "combattant": "Ilian Bouafia",
     "drapeau": "dz",
     "resultat": "win",
@@ -1501,6 +1528,15 @@
     "evenement": "HXMMA 38 - Hexagone MMA 38",
     "date": "2026-01-23",
     "methode": "Decision (Unanimous)"
+  },
+  {
+    "combattant": "Clement Giordanengo",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Islem Masraf",
+    "evenement": "HXMMA 38 - Hexagone MMA 38",
+    "date": "2026-01-23",
+    "methode": "TKO (Retirement)"
   },
   {
     "combattant": "Amaury Wako-Zabo",
@@ -1827,6 +1863,15 @@
     "methode": "TKO (Punches)"
   },
   {
+    "combattant": "Elias Boudegzdame",
+    "drapeau": "fr",
+    "resultat": "win",
+    "adversaire": "Edgar Davalos",
+    "evenement": "WNC 3 - Warriors Night Championship 3",
+    "date": "2025-10-18",
+    "methode": "Submission (Rear-Naked Choke)"
+  },
+  {
     "combattant": "Vincent del Guerra",
     "drapeau": "fr",
     "resultat": "win",
@@ -2041,6 +2086,15 @@
     "evenement": "ARES 31 - Sola vs. Oudelha",
     "date": "2025-06-14",
     "methode": "Decision (Unanimous)"
+  },
+  {
+    "combattant": "Sami Yahia",
+    "drapeau": "fr",
+    "resultat": "loss",
+    "adversaire": "Abdul Hussein",
+    "evenement": "UAE Warriors 59 - Arabia vs. Africa 4",
+    "date": "2025-06-12",
+    "methode": "TKO (Knees and Punches)"
   },
   {
     "combattant": "Zakaria Hamou",

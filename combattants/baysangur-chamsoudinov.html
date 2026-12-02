@@ -654,16 +654,82 @@
     background: url('../fond.jpg') center / cover no-repeat;
     opacity: 0.14;
   }
+
+  /* portrait (si portraits/<fiche>.jpg existe), un clic l'ouvre en grand */
+  .portrait-btn { padding: 0; border: 0; background: none; cursor: zoom-in;
+    line-height: 0; }
+  .portrait-btn:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
+  .portrait { display: block; object-fit: cover; background: var(--bar); }
+  dialog.portrait-grand { padding: 0; border: 1px solid var(--or);
+    border-radius: 14px; background: var(--bar); width: min(90vw, 520px);
+    cursor: zoom-out; }
+  dialog.portrait-grand img { display: block; width: 100%; height: auto;
+    border-radius: 14px; }
+  dialog.portrait-grand::backdrop { background: rgba(0,0,0,0.82); }
+
+  /* "haut" : carre au-dessus du nom */
+  header.fiche--haut .portrait-btn { display: block; margin: 0 auto 1rem;
+    border-radius: 14px; }
+  header.fiche--haut .portrait { width: 180px; height: 180px;
+    border-radius: 14px; border: 1px solid var(--bord);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+  @media (max-width: 520px) {
+    header.fiche--haut .portrait { width: 140px; height: 140px; }
+  }
+
+  /* "rond" : rond a cote du nom */
+  header.fiche--rond { display: flex; align-items: center;
+    justify-content: center; gap: 1.2rem; }
+  header.fiche--rond .portrait-btn { flex: none; border-radius: 50%; }
+  header.fiche--rond .record { white-space: nowrap; }
+  header.fiche--rond .portrait { width: 120px; height: 120px;
+    border-radius: 50%; border: 2px solid var(--or); }
+  @media (max-width: 520px) {
+    header.fiche--rond { gap: 0.8rem; }
+    header.fiche--rond .portrait { width: 84px; height: 84px; }
+  }
+  @media (max-width: 380px) {
+    header.fiche--rond { gap: 0.7rem; }
+    header.fiche--rond h1 { font-size: 1.75rem; }
+    header.fiche--rond .portrait { width: 68px; height: 68px; }
+  }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Baïssangour Chamsoudinov", "url": "https://mmaradar.fr/combattants/baysangur-chamsoudinov.html", "jobTitle": "Combattant de MMA", "alternateName": ["Baki"], "birthDate": "2001-08-16", "nationality": {"@type": "Country", "name": "France"}, "sameAs": ["https://www.sherdog.com/fighter/Baissangour-Chamsoudinov-340851", "https://www.tapology.com/fightcenter/fighters/245988-chamsoudinov-baysangur", "https://www.instagram.com/baysangur/", "https://fr.wikipedia.org/wiki/Ba%C3%AFssangour_Chamsoudinov"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Baïssangour Chamsoudinov", "url": "https://mmaradar.fr/combattants/baysangur-chamsoudinov.html", "jobTitle": "Combattant de MMA", "alternateName": ["Baki"], "birthDate": "2001-08-16", "nationality": {"@type": "Country", "name": "France"}, "sameAs": ["https://www.sherdog.com/fighter/Baissangour-Chamsoudinov-340851", "https://www.tapology.com/fightcenter/fighters/245988-chamsoudinov-baysangur", "https://www.instagram.com/baysangur/", "https://fr.wikipedia.org/wiki/Ba%C3%AFssangour_Chamsoudinov"], "image": "https://mmaradar.fr/portraits/baysangur-chamsoudinov.jpg"}</script>
 </head>
 <body>
 <div class="wrap">
   <p class="haut"><a class="retour" href="../index.html">&larr; Tous les prochains combats</a></p>
-  <header class="fiche">
+  <header class="fiche fiche--rond"><button class="portrait-btn" type="button" aria-label="Agrandir le portrait" onclick="document.getElementById('portrait-grand').showModal()" data-umami-event="Portrait agrandi" data-umami-event-combattant="Baki"><img class="portrait" src="../portraits/baysangur-chamsoudinov.jpg?v=b51d9eda" alt="Portrait de Baki" width="120" height="120"></button><dialog class="portrait-grand" id="portrait-grand" onclick="this.close()"><img src="../portraits/baysangur-chamsoudinov.jpg?v=b51d9eda" alt="Portrait de Baki" width="600" height="600" loading="lazy"></dialog><div>
     <h1>Baïssangour Chamsoudinov</h1>
-    <p class="surnom">« Baki »<span class="sep">·</span><span class="record">10-1-0</span></p>
-  </header>
+    <p class="surnom">«&nbsp;Baki&nbsp;»<span class="sep">·</span><span class="record">10-1-0</span></p>
+  </div></header><script>
+(function () {
+  var tete = document.querySelector("header.fiche--rond");
+  if (!tete) return;
+  var h = tete.querySelector("h1"), rond = tete.querySelector(".portrait-btn");
+  if (!h || !rond) return;
+  var MINI = 16;
+  function ajuster() {
+    h.style.fontSize = "";
+    h.style.whiteSpace = "nowrap";
+    var ecart = parseFloat(getComputedStyle(tete).columnGap) || 0;
+    var dispo = tete.clientWidth - rond.offsetWidth - ecart;
+    if (h.scrollWidth <= dispo) return;              // tient deja : on ne touche a rien
+    var taille = parseFloat(getComputedStyle(h).fontSize);
+    taille = Math.floor(taille * dispo / h.scrollWidth * 2) / 2;
+    while (taille >= MINI) {
+      h.style.fontSize = taille + "px";
+      if (h.scrollWidth <= dispo) return;
+      taille -= 0.5;
+    }
+    h.style.fontSize = "";                            // trop long : deux lignes
+    h.style.whiteSpace = "";
+  }
+  ajuster();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajuster);
+  window.addEventListener("resize", ajuster);
+})();
+</script>
 
   <p class="boutons"><a class="bouton" href="https://www.sherdog.com/fighter/Baissangour-Chamsoudinov-340851" target="_blank" rel="noopener" data-umami-event="Sherdog depuis fiche" data-umami-event-combattant="Baki">Sherdog<span class="fleche"> &rarr;</span></a><a class="bouton" href="https://www.tapology.com/fightcenter/fighters/245988-chamsoudinov-baysangur" target="_blank" rel="noopener" data-umami-event="Tapology depuis fiche" data-umami-event-combattant="Baki">Tapology<span class="fleche"> &rarr;</span></a><a class="bouton" href="https://www.instagram.com/baysangur/" target="_blank" rel="noopener" data-umami-event="Instagram depuis fiche" data-umami-event-combattant="Baki">Instagram<span class="fleche"> &rarr;</span></a><a class="bouton" href="https://fr.wikipedia.org/wiki/Ba%C3%AFssangour_Chamsoudinov" target="_blank" rel="noopener" data-umami-event="Wikipedia depuis fiche" data-umami-event-combattant="Baki">Wikipédia<span class="fleche"> &rarr;</span></a></p>
 
