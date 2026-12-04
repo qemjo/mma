@@ -1,6 +1,6 @@
 {
   "_aide": "Une entree par evenement, rangee par adresse de sa page Sherdog : deux soirees differentes portent parfois le meme nom. Repere-toi a la ligne _evenement, reecrite a chaque passage, ne la remplis pas. A saisir : heure (ex: 21:00, garde ce format, il alimente aussi l'agenda et Google), chaine (ex: RMC Sport 1), lien (adresse de la page de diffusion, facultatif). Seconde ligne pour les prelims : heure_prelim (ex: 19:30), prelim (ex: Prelims Twitch) et lien_prelim. Laisse vide si inconnu, puis relance generer_site.py.",
-  "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777": {
+  "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777": {
     "_evenement": "05/12/2026 - UFC Fight Night 295 (Riyadh)",
     "heure": "20:30",
     "chaine": "RMC Sport 1",

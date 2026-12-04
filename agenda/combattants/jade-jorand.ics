@@ -7,11 +7,11 @@ X-WR-CALNAME:Jade Jorand · MMA Radar
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:jade-jorand-375539-kinga-jendrasik-214669-2026-12-11@mmaradar.fr
-DTSTAMP:20261203T081742Z
+UID:jade-jorand-375539-noelle-grandjean-394952-2026-12-11@mmaradar.fr
+DTSTAMP:20261204T045544Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Jade Jorand vs Kinga Jendrasik · ARES 46
+SUMMARY:Jade Jorand vs Noelle Grandjean · ARES 46
 LOCATION:Adidas Arena\, Paris\, France
 DESCRIPTION:Fiche du combattant : https://mmaradar.fr/combattants/jade-jor
  and.html

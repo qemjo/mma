@@ -4,14 +4,14 @@ PRODID:-//MMA Radar//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-11-ares-46@mmaradar.fr
-DTSTAMP:20261203T081741Z
+DTSTAMP:20261204T045544Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:ARES 46
 LOCATION:Adidas Arena\, Paris\, France
-DESCRIPTION:Alexis Nicolas vs Bilal Bakhouche-Chareuf\nJade Jorand vs King
- a Jendrasik\nAssita Ouattara vs Ghita Chafik\nhttps://www.sherdog.com/eve
- nts/ARES-46-Barboza-vs-BakhoucheChareuf-114552
+DESCRIPTION:Alexis Nicolas vs Bilal Bakhouche-Chareuf\nJade Jorand vs Noel
+ le Grandjean\nAssita Ouattara vs Ghita Chafik\nhttps://www.sherdog.com/ev
+ ents/ARES-46-Barboza-vs-BakhoucheChareuf-114552
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C'est aujourd'hui

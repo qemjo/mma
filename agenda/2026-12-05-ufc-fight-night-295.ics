@@ -4,15 +4,15 @@ PRODID:-//MMA Radar//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-05-ufc-fight-night-295@mmaradar.fr
-DTSTAMP:20261203T081741Z
+DTSTAMP:20261204T045544Z
 DTSTART:20261205T193000Z
 DTEND:20261205T223000Z
 SUMMARY:UFC Fight Night 295
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 DESCRIPTION:Matthieu Letho Duclos vs Modestino Rodrigues\nDiffusion : RMC 
  Sport 1\nPrelims : Prelims Twitch (16:00)\nhttps://www.twitch.tv/rmcsport
- \nhttps://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedo
- v-114777
+ \nhttps://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-
+ 114777
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le combat commence dans une heure

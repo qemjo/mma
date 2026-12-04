@@ -14,7 +14,7 @@
     "evenement": "UFC Fight Night 295",
     "date": "2026-12-05",
     "lieu": "ANB Arena, Riyadh, Saudi Arabia",
-    "lien_evenement": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777"
+    "lien_evenement": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777"
   },
   {
     "combattant": "Ylies Djiroun",
@@ -70,15 +70,15 @@
   {
     "combattant": "Jade Jorand",
     "url_suivi": "https://www.sherdog.com/fighter/Jade-Jorand-375539",
-    "url_adversaire": "https://www.sherdog.com/fighter/Kinga-Jendrasik-214669",
+    "url_adversaire": "https://www.sherdog.com/fighter/Noelle-Grandjean-394952",
     "drapeau": "fr",
     "record_suivi": "5-3-0 (WIN-LOSS-DRAW)",
     "titre": true,
     "categorie": "Strawweight",
     "ordre": 992,
-    "drapeau_adversaire": "pl",
-    "adversaire": "Kinga Jendrasik",
-    "record_adversaire": "3-3-0 (WIN-LOSS-DRAW)",
+    "drapeau_adversaire": "fr",
+    "adversaire": "Noelle Grandjean",
+    "record_adversaire": "5-3-0 (WIN-LOSS-DRAW)",
     "evenement": "ARES 46",
     "date": "2026-12-11",
     "lieu": "Adidas Arena, Paris, France",
