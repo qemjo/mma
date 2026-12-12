@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-19-ksw-124@mmaradar.fr
+DTSTAMP:20261212T081742Z
+DTSTART:20261219T193000Z
+DTEND:20261219T223000Z
+SUMMARY:KSW 124
+LOCATION:PreZero Arena\, Gliwice\, Poland
+DESCRIPTION:Hugo Deux vs Adam Soldaev\nSouheil Kaouchen vs Oleksii Polishc
+ huk\nDiffusion : RMC Sport Live 2\nhttps://rmcsport.tv\nhttps://www.sherd
+ og.com/events/KSW-124-Pawlak-vs-Kuberski-114438
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

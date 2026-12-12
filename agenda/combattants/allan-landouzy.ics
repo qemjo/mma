@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allan Landouzy · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:allan-landouzy-408988-benjamin-molnar-71652-2026-11-27@mmaradar.fr
+DTSTAMP:20261127T130757Z
+DTSTART:20261127T193000Z
+DTEND:20261127T223000Z
+SUMMARY:Allan Landouzy vs Benjamin Molnar · Hexagone MMA 49
+LOCATION:Glaz Arena\, Cesson-Sevigne\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (20:30)\nPrelims (19:00) :\nTwitch htt
+ ps://www.twitch.tv/rmcsport\nYouTube https://www.youtube.com/@rmcsportcom
+ bat\nFiche du combattant : https://mmaradar.fr/combattants/allan-landouzy
+ .html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

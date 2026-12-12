@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baris Adiguzel · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:baris-adiguzel-303643-jack-cartwright-162593-2026-12-19@mmaradar.fr
+DTSTAMP:20261212T081742Z
+DTSTART:20261219T193000Z
+DTEND:20261219T223000Z
+SUMMARY:Baris Adiguzel vs Jack Cartwright · PFL Lyon 2026
+LOCATION:LDLC Arena\, Lyon\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (20:30)\nhttps://www.rmcsport.tv\nPrel
+ ims : Twitch RMC Sport (17:00)\nhttps://www.twitch.tv/rmcsport\nFiche du 
+ combattant : https://mmaradar.fr/combattants/baris-adiguzel.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

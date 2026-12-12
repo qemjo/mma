@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Souheil Kaouchen · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:oleksii-polishchuk-218811-souheil-kaouchen-442299-2026-12-19@mmaradar.
+ fr
+DTSTAMP:20261212T081742Z
+DTSTART:20261219T193000Z
+DTEND:20261219T223000Z
+SUMMARY:Souheil Kaouchen vs Oleksii Polishchuk · KSW 124
+LOCATION:PreZero Arena\, Gliwice\, Poland
+DESCRIPTION:Diffusion : RMC Sport Live 2 (20:30)\nhttps://rmcsport.tv\nFic
+ he du combattant : https://mmaradar.fr/combattants/souheil-kaouchen.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

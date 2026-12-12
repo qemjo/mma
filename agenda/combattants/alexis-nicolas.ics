@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alexis Nicolas · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:alexis-nicolas-441547-bilal-bakhouchechareuf-484183-2026-12-11@mmarada
+ r.fr
+DTSTAMP:20261211T202238Z
+DTSTART:20261211T193000Z
+DTEND:20261211T223000Z
+SUMMARY:Alexis Nicolas vs Bilal Bakhouche-Chareuf · ARES 46
+LOCATION:Adidas Arena\, Paris\, France
+DESCRIPTION:Diffusion : CANAL+ Sport 360 (20:30)\nhttps://www.canalplus.co
+ m/sport/ares-46-1re-partie/h/27251116_50001\nPrelims : Prelims sur Twitch
+  (18:30)\nhttps://www.twitch.tv/canalplussport\nFiche du combattant : htt
+ ps://mmaradar.fr/combattants/alexis-nicolas.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

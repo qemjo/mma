@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alou Camara · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:alou-camara-406862-arthur-polidoro-496712-2026-12-11@mmaradar.fr
+DTSTAMP:20261211T202238Z
+DTSTART:20261211T193000Z
+DTEND:20261211T223000Z
+SUMMARY:Alou Camara vs Arthur Polidoro · ARES 46
+LOCATION:Adidas Arena\, Paris\, France
+DESCRIPTION:Diffusion : CANAL+ Sport 360 (20:30)\nhttps://www.canalplus.co
+ m/sport/ares-46-1re-partie/h/27251116_50001\nPrelims : Prelims sur Twitch
+  (18:30)\nhttps://www.twitch.tv/canalplussport\nFiche du combattant : htt
+ ps://mmaradar.fr/combattants/alou-camara.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Programme et calendrier MMA : prochains combats des Français</title>
+<meta name="description" content="Les prochains événements MMA avec des combattants français et francophones : UFC, PFL, ARES, Hexagone, KSW. Dates, villes, horaires et diffusion.">
+<link rel="canonical" href="https://mmaradar.fr/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MMA Radar">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Programme et calendrier MMA : prochains combats des Français">
+<meta property="og:description" content="Les prochains événements MMA avec des combattants français et francophones : UFC, PFL, ARES, Hexagone, KSW. Dates, villes, horaires et diffusion.">
+<meta property="og:url" content="https://mmaradar.fr/">
+<meta property="og:image" content="https://mmaradar.fr/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MMA Radar, le calendrier des combats des francophones">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Programme et calendrier MMA : prochains combats des Français">
+<meta name="twitter:description" content="Les prochains événements MMA avec des combattants français et francophones : UFC, PFL, ARES, Hexagone, KSW. Dates, villes, horaires et diffusion.">
+<meta name="twitter:image" content="https://mmaradar.fr/partage.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MMA Radar">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="icones/icone.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icones/icone-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icones/icone-180.png">
+<meta name="theme-color" content="#0f0f13">
+<meta name="color-scheme" content="dark">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="20e687c1-5629-4138-9b0d-3255669e6390"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: dark;
+    --noir: #0a0a0c;
+    --bar: #1b1b21;
+    --bar-clair: #232329;
+    --bord: #34343d;
+    --or: #f2c14e;
+    --blanc: #f5f5f7;
+    --gris: #9a9aa4;
+    --sombre: #14140f;
+  }
+
+  * { box-sizing: border-box; }
+
+  /* La couleur doit habiller aussi la zone reservee par le telephone
+     (barre de navigation gestuelle en bas), sinon elle reste blanche. */
+  html {
+    background-color: var(--noir);
+    scrollbar-color: var(--bord) var(--noir);
+  }
+
+  body {
+    margin: 0;
+    padding: 0 1.2rem 2.6rem;
+    padding-left: calc(1.2rem + env(safe-area-inset-left));
+    padding-right: calc(1.2rem + env(safe-area-inset-right));
+    padding-bottom: calc(2.6rem + env(safe-area-inset-bottom));
+    background-color: transparent;
+    background-image: repeating-linear-gradient(
+      135deg, rgba(255,255,255,0.016) 0 2px, transparent 2px 16px);
+    color: var(--blanc);
+    font-family: Inter, system-ui, sans-serif;
+  }
+
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  header.top { padding: 2.6rem 0 0.8rem; text-align: center; }
+
+  h1 {
+    font-family: Oswald, sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    margin: 0;
+  }
+
+  h1 em {
+    color: var(--or);
+    font-style: normal;
+    /* insecable : la coupure tombe apres "combats", pas apres "des" */
+    white-space: nowrap;
+  }
+
+  .sub { color: var(--gris); font-size: 0.85rem; margin: 0.7rem 0 0; }
+  .sub-liste { margin: 0.35rem 0 0; font-size: 0.86rem; }
+  .sub-liste a { color: var(--or); font-weight: 600; text-decoration: none; }
+  .sub-liste a:hover { text-decoration: underline; }
+
+  /* ---- bandeau de mois ---- */
+  .mois {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 1.5rem 0 0.6rem;
+  }
+
+  .mois:first-of-type { margin-top: 0.6rem; }
+
+  .mois__titre {
+    font-family: Oswald, sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    letter-spacing: 0.12em;
+    color: var(--blanc);
+    white-space: nowrap;
+  }
+
+  .mois__titre .annee { color: var(--or); margin-left: 0.35rem; }
+
+  .mois__filet {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--or), rgba(242, 193, 78, 0.06));
+  }
+
+  /* ---- ligne evenement ---- */
+  details.ev { margin: 0 0 0.85rem; }
+
+  summary.ev__bar {
+    display: grid;
+    grid-template-columns: 78px 110px minmax(0, 250px) minmax(0, 180px) minmax(0, 1fr) 58px 16px;
+    align-items: center;
+    gap: 1.1rem;
+    background: linear-gradient(180deg, #17171c, #121216);
+    border: 1px solid #2a2a33;
+    border-radius: 12px;
+    padding: 0.55rem 1.3rem;
+    transform: skew(-8deg);
+    cursor: pointer;
+    list-style: none;
+    transition: border-color 0.15s, background 0.15s;
+    /* garde le bloc incline sur une couche stable : sans cela le texte
+       penche est recalcule a chaque survol et semble trembler */
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+
+  /* barre ouverte : plus claire, reliee a son panneau */
+  details[open] > summary.ev__bar {
+    background: linear-gradient(180deg, #2b2b34, #22222a);
+    border-color: rgba(242, 193, 78, 0.55);
+  }
+
+  /* barre fermee : logo et date en retrait */
+  details:not([open]) > summary.ev__bar .ev__logo { opacity: 0.62; }
+  details:not([open]) > summary.ev__bar .ev__date { background: #3a3a42; }
+
+  summary.ev__bar::-webkit-details-marker { display: none; }
+
+  summary.ev__bar:hover { border-color: var(--or); }
+
+  summary.ev__bar:focus-visible {
+    outline: 2px solid var(--or);
+    outline-offset: 2px;
+  }
+
+  .ck {
+    transform: skew(8deg);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .ev__date {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-family: Oswald, sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+    background: #46464e;
+    color: var(--blanc);
+    border-radius: 7px;
+    padding: 0.3rem 0.4rem;
+    white-space: nowrap;
+  }
+
+  details[open] .ev__date { background: var(--or); color: var(--sombre); }
+
+  summary.ev__bar > .ck:nth-child(2) { justify-content: center; }
+  summary.ev__bar > .ck:nth-child(6) { justify-content: flex-end; }
+
+  .ev__logo {
+    width: auto;
+    max-width: 106px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.92;
+    transition: filter 0.18s, opacity 0.18s;
+  }
+
+  /* evenement deplie : les logos qui le supportent reprennent leurs couleurs */
+  details[open] > summary.ev__bar .ev__logo[data-couleur="1"] {
+    filter: none;
+    opacity: 1;
+  }
+
+  .ev__badge {
+    font-family: Oswald, sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.07em;
+    color: #d6d6de;
+    border: 1px solid #4c4c55;
+    border-radius: 5px;
+    padding: 0.18rem 0.5rem;
+    white-space: nowrap;
+  }
+
+  .ev__nom {
+    font-family: Oswald, sans-serif;
+    font-weight: 500;
+    font-size: 1.02rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nom-court { display: none; }
+
+  .ev__ville {
+    font-family: Oswald, sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--gris);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ev__avec {
+    justify-content: flex-start;
+    text-align: left;
+    font-size: 0.8rem;
+    min-width: 0;
+  }
+
+  .ev__avec-txt {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* l'italique deborde de sa largeur theorique : on laisse de la marge */
+    padding-right: 0.22em;
+  }
+
+  .ev__avec-label { color: var(--or); font-weight: 700; }
+
+  /* surlignage des lettres tapees dans la recherche */
+  mark.trouve {
+    background: var(--or);
+    color: var(--sombre);
+    border-radius: 2px;
+    padding: 0 0.1em;
+  }
+
+  .ev__avec-noms {
+    color: var(--blanc);
+    font-weight: 600;
+    font-style: italic;
+    text-transform: uppercase;
+    padding-right: 0.12em;
+  }
+
+  .ev__chev {
+    flex: none;
+    color: var(--or);
+    font-size: 0.95rem;
+    line-height: 1;
+    transition: transform 0.15s;
+  }
+
+
+  details[open] .ev__chev { transform: rotate(90deg); }
+
+  /* ---- volet deplie ---- */
+  .ev__body {
+    margin: 0.45rem 1.6rem 0;
+    padding: 0.8rem 1.1rem 0.45rem;
+    background: #24242c;
+    border: 1px solid #3a3a45;
+    border-left: 3px solid var(--or);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+  }
+
+  .fight {
+    display: grid;
+    /* La categorie et la ceinture sont positionnees par-dessus la ligne :
+       elles ne participent pas au calcul des largeurs, donc les deux
+       colonnes de noms restent strictement egales et le VS est au centre. */
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #131318;
+    border: 1px solid #3a3a45;
+    border-radius: 10px;
+    padding: 0.5rem 168px;
+    margin: 0 0 0.55rem;
+    transform: skew(-8deg);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+
+  .fight > .ck:nth-child(1),
+  .fight > .ck:nth-child(2) {
+    position: absolute;
+    top: 50%;
+    transform: skew(8deg) translateY(-50%);
+  }
+
+  .fight > .ck:nth-child(1) { left: 1.1rem; max-width: 108px; }
+  .fight > .ck:nth-child(2) { left: 8.3rem; max-width: 34px; overflow: hidden; }
+
+  .fight > .ck:nth-child(3) { flex: 1 1 0; min-width: 0; }
+  .fight > .ck:nth-child(4) { flex: none; }
+  .fight > .ck:nth-child(5) { flex: 1 1 0; min-width: 0; }
+
+  .fight > .ck:nth-child(3) { justify-content: flex-end; text-align: right; }
+
+  .fight__col {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .fight .ck:nth-child(3) .fight__col { text-align: right; }
+
+  .fight__nom {
+    display: block;
+    width: 100%;
+    font-family: Oswald, sans-serif;
+    font-weight: 500;
+    font-size: 0.98rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: var(--blanc);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .fight__nom--suivi { font-weight: 700; }
+
+  a.fight__nom--suivi {
+    color: var(--blanc);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(242, 193, 78, 0.55);
+  }
+
+  a.fight__nom--suivi:hover, a.fight__nom--suivi:focus {
+    color: var(--or);
+    border-bottom-color: var(--or);
+  }
+
+  .fight__rec {
+    font-size: 0.68rem;
+    color: #8a8a94;
+    letter-spacing: 0.03em;
+  }
+
+  .fight__vs {
+    font-family: Oswald, sans-serif;
+    font-weight: 700;
+    font-size: 0.68rem;
+    color: var(--sombre);
+    background: var(--or);
+    border-radius: 999px;
+    padding: 0.22rem 0.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .belt { flex: none; }
+
+  .fight__titre {
+    font-family: Oswald, sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.09em;
+    color: var(--or);
+  }
+
+  .fight__titre-bloc {
+    justify-content: flex-start;
+    gap: 0.35rem;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  /* un peu d'air entre les noms et la pastille VS */
+  .fight > .ck:nth-child(3) { padding-right: 0.55rem; }
+  .fight > .ck:nth-child(5) { padding-left: 0.55rem; }
+
+  .ev__foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.15rem 0.4rem 0.5rem;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6c6c76;
+  }
+
+  .ev__foot a { color: var(--gris); text-decoration: none; }
+  .ev__foot a:hover, .ev__foot a:focus { color: var(--or); }
+
+  .ev__actions { display: flex; gap: 1.1rem; align-items: center; }
+
+  .ev__foot a.ev__ics {
+    display: flex;
+    align-items: center;
+    color: var(--or);
+    opacity: 0.72;
+    transition: opacity 0.15s;
+  }
+  /* icone agenda un peu plus grande, trait aussi fin qu'avant,
+     et zone de clic elargie sans pousser le reste */
+  .ev__foot a.ev__ics { padding: 0.35rem; margin: -0.35rem; }
+  .ev__foot a.ev__ics svg { width: 19px; height: 19px; }
+  .ev__foot a.ev__ics svg * { vector-effect: non-scaling-stroke;
+                              stroke-width: 1.3px; }
+
+  .ev__foot a.ev__ics:hover,
+  .ev__foot a.ev__ics:focus { color: var(--or); opacity: 1; }
+
+  .ev__gauche {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+  }
+
+  .ev__diffusion { color: var(--blanc); }
+
+  .ev__diffusion a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(242, 193, 78, 0.45);
+    text-underline-offset: 2px;
+  }
+
+  .flag { height: 14px; border-radius: 2px; flex: none; }
+
+  /* texte lu par les lecteurs d'ecran, invisible a l'ecran */
+  .sr {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+
+  .empty { color: var(--gris); text-align: center; margin: 3rem 0; }
+
+  /* ---- invitation a installer l'application ---- */
+  .install {
+    position: fixed;
+    left: 50%;
+    bottom: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    max-width: calc(100% - 1.6rem);
+    padding: 0.6rem 0.7rem 0.6rem 1.1rem;
+    background: var(--bar-clair);
+    border: 1px solid var(--or);
+    border-radius: 999px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.55);
+    font-size: 0.82rem;
+  }
+
+  .install[hidden] { display: none; }
+
+  .install__txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .install__txt b { color: var(--or); }
+
+  .install__oui {
+    flex: none;
+    font-family: Oswald, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--sombre);
+    background: var(--or);
+    border: none;
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    cursor: pointer;
+  }
+
+  .install__non {
+    flex: none;
+    background: none;
+    border: none;
+    color: var(--gris);
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 0.2rem;
+  }
+
+  .install__non:hover { color: var(--blanc); }
+
+  @media (max-width: 560px) {
+    .install { font-size: 0.74rem; gap: 0.6rem; padding-left: 0.9rem; }
+    .install__oui { font-size: 0.68rem; padding: 0.35rem 0.7rem; }
+  }
+
+  footer p { margin: 0.35rem 0; }
+
+  footer a {
+    color: var(--gris);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(242, 193, 78, 0.4);
+  }
+
+  footer a:hover, footer a:focus {
+    color: var(--or);
+    border-bottom-color: var(--or);
+  }
+
+  footer {
+    margin-top: 1.6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid #24242c;
+    color: #62626c;
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  /* ---- petits ecrans ---- */
+  @media (max-width: 860px) {
+    summary.ev__bar, .fight { transform: none; }
+    .ck { transform: none; }
+
+    summary.ev__bar {
+      grid-template-columns: auto auto 1fr auto;
+      gap: 0.6rem 0.9rem;
+      padding: 0.6rem 0.9rem;
+    }
+
+    .ev__nom { white-space: normal; }
+    .ev__ville { grid-column: 1 / -2; }
+    .ev__avec { grid-column: 1 / -1; justify-content: flex-start; text-align: left; }
+    .ev__avec-txt { white-space: normal; }
+
+    .ev__body { margin: 0.4rem 0 0; padding: 0.6rem 0.6rem 0.3rem; }
+
+    .fight { grid-template-columns: 1fr; gap: 0.35rem; padding: 0.6rem 0.9rem; }
+    .fight .ck:nth-child(2) { justify-content: flex-start; text-align: left; }
+    .fight .ck:nth-child(2) .fight__col { text-align: left; }
+    .fight__vs { justify-self: start; }
+    .fight__cat { flex-direction: row; }
+    .rl { grid-template-columns: 46px 18px 1fr; }
+    .rl__meth, .rl__ev { display: none; }
+    .outils { margin-top: 1.2rem; }
+  }
+
+  /* ---- pastille compte a rebours ---- */
+  .jchip {
+    font-family: Oswald, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--gris);
+    border: 1px solid #3a3a45;
+    border-radius: 999px;
+    padding: 0.16rem 0.55rem;
+    white-space: nowrap;
+  }
+
+  .jchip--hot {
+    color: var(--sombre);
+    background: var(--or);
+    border-color: var(--or);
+  }
+
+  /* ---- categorie de poids ---- */
+  .fight__cat {
+    justify-content: flex-start;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    display: block;
+    font-family: Oswald, sans-serif;
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+    color: #8a8a94;
+    text-transform: uppercase;
+  }
+
+  /* ---- annule / reporte ---- */
+  .fight--annule { opacity: 0.6; }
+  .fight--annule .fight__nom { text-decoration: line-through; }
+  .fight__vs--annule { background: #e5484d; color: #fff; }
+
+  .chip--reporte {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    color: #12120f;
+    background: #e8933a;
+    border-radius: 4px;
+    padding: 0.1rem 0.35rem;
+  }
+
+  /* ---- barre d'outils ---- */
+  .outils {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    margin: 1.6rem 0 0.4rem;
+  }
+
+  .outils__recherche {
+    flex: 1 1 240px;
+    background: #15151a;
+    border: 1px solid var(--bord);
+    border-radius: 999px;
+    color: var(--blanc);
+    font-family: Inter, sans-serif;
+    font-size: 0.85rem;
+    padding: 0.55rem 1.1rem;
+    outline: none;
+  }
+
+  .outils__recherche:focus { border-color: var(--or); }
+  .outils__recherche::placeholder { color: #6a6a74; }
+
+  /* ---- derniers resultats ---- */
+  details.recap { max-width: 800px; margin: 0.9rem auto 0; }
+
+  summary.recap__bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    list-style: none;
+    cursor: pointer;
+    font-family: Oswald, sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    color: var(--gris);
+    border: 1px solid var(--bord);
+    border-radius: 999px;
+    padding: 0.45rem 1.2rem;
+  }
+
+  summary.recap__bar::-webkit-details-marker { display: none; }
+  summary.recap__bar:hover { color: var(--blanc); border-color: var(--or); }
+
+  .recap__chev { color: var(--or); font-size: 0.7rem; transition: transform 0.15s; }
+  details[open] > .recap__bar .recap__chev { transform: rotate(90deg); }
+
+  .recap__body {
+    margin-top: 0.5rem;
+    border: 1px solid #26262e;
+    border-radius: 10px;
+    padding: 0.3rem 0.9rem;
+    background: rgba(21, 21, 26, 0.6);
+  }
+
+  .rl {
+    display: grid;
+    grid-template-columns: 52px 20px minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.42rem 0.2rem;
+    font-size: 0.78rem;
+    text-align: left;
+  }
+
+  .rl + .rl { border-top: 1px solid #222229; }
+
+  .rl__date { color: #6a6a74; font-family: Oswald, sans-serif; font-size: 0.7rem; }
+
+  .rl__badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    font-family: Oswald, sans-serif;
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: #0d0d10;
+  }
+
+  .rl__badge--v { background: #46c07a; }
+  .rl__badge--d { background: #e5484d; color: #fff; }
+  .rl__badge--n { background: #6a6a74; color: #fff; }
+
+  .rl__nom {
+    font-family: Oswald, sans-serif;
+    text-transform: uppercase;
+    color: var(--blanc);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .rl__nom em {
+    color: var(--gris);
+    font-style: normal;
+    font-family: Inter, sans-serif;
+    font-size: 0.74rem;
+    text-transform: none;
+  }
+
+  .rl__meth {
+    color: #8a8a94;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .rl__ev {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+
+  .rl__logo {
+    width: auto;
+    max-width: 66px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.55;
+  }
+
+  .rl__sigle {
+    font-family: Oswald, sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+    color: #6a6a74;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  a.rl__lien {
+    color: var(--blanc);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(242, 193, 78, 0.55);
+  }
+
+  a.rl__lien:hover, a.rl__lien:focus {
+    color: var(--or);
+    border-bottom-color: var(--or);
+  }
+
+  /* ================= AFFINAGE MOBILE ================= */
+  @media (max-width: 860px) {
+    body {
+      padding: 0 0.7rem 1.6rem;
+      padding-left: calc(0.7rem + env(safe-area-inset-left));
+      padding-right: calc(0.7rem + env(safe-area-inset-right));
+      padding-bottom: calc(1.6rem + env(safe-area-inset-bottom));
+    }
+
+    header.top { padding: 1.6rem 0 0.5rem; }
+    h1 { font-size: clamp(1.4rem, 6.5vw, 2rem); }
+    .sub { font-size: 0.76rem; margin-top: 0.5rem; }
+
+    .outils { margin: 1rem 0 0.3rem; }
+    .outils__recherche { padding: 0.5rem 0.9rem; font-size: 0.82rem; }
+
+    .mois { margin: 1.1rem 0 0.45rem; gap: 0.6rem; }
+    footer { margin-top: 1rem; }
+    .mois__titre { font-size: 0.78rem; letter-spacing: 0.1em; }
+
+    /* --- barre evenement : 2 rangees --- */
+    /* le logo disparait : le nom de l'evenement dit deja l'organisation */
+    details.ev { margin-bottom: 0.5rem; }
+
+    summary.ev__bar {
+      grid-template-columns: 62px minmax(0, 1fr) auto auto 14px;
+      gap: 0.3rem 0.55rem;
+      padding: 0.5rem 0.7rem;
+      border-radius: 9px;
+    }
+
+    summary.ev__bar > .ck:nth-child(1) { grid-area: 1 / 1 / 2 / 2; }
+    summary.ev__bar > .ck:nth-child(3) { grid-area: 1 / 2 / 2 / 3; }
+    summary.ev__bar > .ck:nth-child(2) { grid-area: 1 / 3 / 2 / 4;
+                                         display: flex;
+                                         justify-content: flex-start; }
+    summary.ev__bar > .ck:nth-child(6) { grid-area: 1 / 4 / 2 / 5;
+                                         display: flex; }
+    summary.ev__bar > .ck:nth-child(7) { grid-area: 1 / 5 / 2 / 6; }
+    summary.ev__bar > .ck:nth-child(4) { grid-area: 2 / 1 / 3 / 2; }
+    summary.ev__bar > .ck:nth-child(5) { grid-area: 2 / 2 / 3 / 6; }
+
+    /* max-height plafonne la hauteur fixee sur chaque logo */
+    .ev__logo { max-height: 15px; max-width: 50px; }
+    .ev__badge { font-size: 0.55rem; padding: 0.1rem 0.3rem; }
+
+    .nom-long { display: none; }
+    .nom-court { display: inline; }
+
+    .jchip { display: inline-block; font-size: 0.6rem; padding: 0.12rem 0.4rem; }
+
+    .ev__date { font-size: 0.78rem; padding: 0.24rem 0.3rem; border-radius: 6px; }
+
+    .ev__nom {
+      font-size: 0.92rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ev__ville { font-size: 0.68rem; }
+    .ev__chev { font-size: 0.8rem; }
+
+    /* AVEC : une seule ligne, pointilles si trop long */
+    .ev__avec { font-size: 0.7rem; }
+    .ev__avec-txt {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* --- volet deplie : les deux noms cote a cote --- */
+    .ev__body { padding: 0.5rem 0.55rem 0.3rem; border-radius: 8px; }
+
+    .duel { margin-bottom: 0.45rem; }
+
+    .fight {
+      padding: 1.85rem 0.6rem 0.55rem;
+    }
+
+    .vote { margin: 0 0.6rem 0.5rem; height: 18px; }
+    .vote__cote { font-size: 0.6rem; }
+
+    /* categorie a gauche, ceinture centree, toutes deux au-dessus des noms */
+    .fight > .ck:nth-child(1) {
+      top: 0.5rem;
+      left: 0.6rem;
+      transform: none;
+      max-width: 45%;
+    }
+
+    .fight > .ck:nth-child(2) {
+      top: 0.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .fight > .ck:nth-child(3) { padding-right: 0.35rem; }
+    .fight > .ck:nth-child(5) { padding-left: 0.35rem; }
+
+    .fight__cat { font-size: 0.58rem; gap: 0.3rem; }
+    .fight__titre { font-size: 0.53rem; }
+
+    /* texte reduit pour que les deux noms tiennent chacun sur une ligne */
+    .fight__nom {
+      font-size: 0.76rem;
+      letter-spacing: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    .fight__col { max-width: 100%; }
+    .fight__rec { font-size: 0.6rem; }
+    .fight__vs { font-size: 0.55rem; padding: 0.14rem 0.32rem; }
+    .flag { height: 11px; }
+    .belt { width: 20px; height: 8px; }
+
+    .ev__foot {
+      padding: 0.1rem 0.2rem 0.35rem;
+      font-size: 0.62rem;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .ev__actions { gap: 0.8rem; }
+
+    /* --- derniers resultats --- */
+    .recap { margin-top: 0.6rem; }
+    summary.recap__bar { font-size: 0.74rem; padding: 0.4rem 1rem; }
+    .recap__body { padding: 0.2rem 0.6rem; }
+
+    .rl {
+      grid-template-columns: 44px 18px minmax(0, 1fr) 46px;
+      gap: 0.15rem 0.45rem;
+      padding: 0.45rem 0.1rem;
+      font-size: 0.74rem;
+    }
+
+    .rl > .rl__date { grid-area: 1 / 1 / 2 / 2; }
+    .rl > .rl__badge { grid-area: 1 / 2 / 2 / 3; }
+    .rl > .rl__nom { grid-area: 1 / 3 / 2 / 4; }
+    .rl > .rl__meth { grid-area: 2 / 3 / 3 / 4; display: block; }
+    .rl > .rl__ev { grid-area: 1 / 4 / 3 / 5; }
+
+    .rl__nom { white-space: normal; font-size: 0.8rem; line-height: 1.2; }
+    .rl__nom em { font-size: 0.7rem; }
+    .rl__meth { font-size: 0.66rem; white-space: normal; }
+    .rl__logo { max-width: 44px; }
+  }
+
+  /* tres petits ecrans : on serre encore un peu */
+  @media (max-width: 400px) {
+    .fight__nom { font-size: 0.7rem; }
+    .fight__rec { font-size: 0.56rem; }
+    .ev__nom { font-size: 0.86rem; }
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url('fond.jpg') center / cover no-repeat;
+    opacity: 0.14;
+  }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "MMA Radar", "url": "https://mmaradar.fr/", "description": "Les prochains événements MMA avec des combattants français et francophones : UFC, PFL, ARES, Hexagone, KSW. Dates, villes, horaires et diffusion.", "inLanguage": "fr"}, {"@type": "SportsEvent", "name": "KSW 124", "startDate": "2026-12-19T20:30:00", "endDate": "2026-12-19T20:30:00", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Hugo Deux"}, {"@type": "Person", "name": "Adam Soldaev"}, {"@type": "Person", "name": "Souheil Kaouchen"}, {"@type": "Person", "name": "Oleksii Polishchuk"}], "competitor": [{"@type": "Person", "name": "Hugo Deux"}, {"@type": "Person", "name": "Adam Soldaev"}, {"@type": "Person", "name": "Souheil Kaouchen"}, {"@type": "Person", "name": "Oleksii Polishchuk"}], "organizer": {"@type": "Organization", "name": "KSW"}, "location": {"@type": "Place", "name": "PreZero Arena", "address": "PreZero Arena, Gliwice, Poland"}, "description": "Diffusion : RMC Sport Live 2", "publication": {"@type": "BroadcastEvent", "name": "KSW 124 sur RMC Sport Live 2", "isLiveBroadcast": true, "startDate": "2026-12-19T20:30:00", "publishedOn": {"@type": "BroadcastService", "name": "RMC Sport Live 2"}}}, {"@type": "SportsEvent", "name": "Professional Fighters League", "startDate": "2026-12-19T20:30:00", "endDate": "2026-12-19T20:30:00", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Taylor Lapilus"}, {"@type": "Person", "name": "Mitchell McKee"}, {"@type": "Person", "name": "Boris Atangana"}, {"@type": "Person", "name": "Bryan Battle"}, {"@type": "Person", "name": "Abdoul Abdouraguimov"}, {"@type": "Person", "name": "Andreeas Binder"}, {"@type": "Person", "name": "Alex Lohore"}, {"@type": "Person", "name": "Oualy Tandia"}, {"@type": "Person", "name": "Ilian Bouafia"}, {"@type": "Person", "name": "Fabian Edwards"}, {"@type": "Person", "name": "Baris Adiguzel"}, {"@type": "Person", "name": "Jack Cartwright"}, {"@type": "Person", "name": "Bafode Gassama"}, {"@type": "Person", "name": "Coby Bradford"}, {"@type": "Person", "name": "Adam Meskini"}, {"@type": "Person", "name": "Brandon Brachet"}, {"@type": "Person", "name": "Zakaria Hamou"}, {"@type": "Person", "name": "Amin Bouazza"}, {"@type": "Person", "name": "Mathilde Aschenbrenner"}, {"@type": "Person", "name": "Shelda Chipito"}], "competitor": [{"@type": "Person", "name": "Taylor Lapilus"}, {"@type": "Person", "name": "Mitchell McKee"}, {"@type": "Person", "name": "Boris Atangana"}, {"@type": "Person", "name": "Bryan Battle"}, {"@type": "Person", "name": "Abdoul Abdouraguimov"}, {"@type": "Person", "name": "Andreeas Binder"}, {"@type": "Person", "name": "Alex Lohore"}, {"@type": "Person", "name": "Oualy Tandia"}, {"@type": "Person", "name": "Ilian Bouafia"}, {"@type": "Person", "name": "Fabian Edwards"}, {"@type": "Person", "name": "Baris Adiguzel"}, {"@type": "Person", "name": "Jack Cartwright"}, {"@type": "Person", "name": "Bafode Gassama"}, {"@type": "Person", "name": "Coby Bradford"}, {"@type": "Person", "name": "Adam Meskini"}, {"@type": "Person", "name": "Brandon Brachet"}, {"@type": "Person", "name": "Zakaria Hamou"}, {"@type": "Person", "name": "Amin Bouazza"}, {"@type": "Person", "name": "Mathilde Aschenbrenner"}, {"@type": "Person", "name": "Shelda Chipito"}], "organizer": {"@type": "Organization", "name": "PFL"}, "location": {"@type": "Place", "name": "LDLC Arena", "address": "LDLC Arena, Lyon, France"}, "description": "Diffusion : RMC Sport 1", "publication": {"@type": "BroadcastEvent", "name": "Professional Fighters League sur RMC Sport 1", "isLiveBroadcast": true, "startDate": "2026-12-19T20:30:00", "publishedOn": {"@type": "BroadcastService", "name": "RMC Sport 1"}}}, {"@type": "SportsEvent", "name": "HXMMA 50", "startDate": "2027-01-08", "endDate": "2027-01-08", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Damien Lapilus"}, {"@type": "Person", "name": "Nika Kobakhidze"}, {"@type": "Person", "name": "Samba Sima"}, {"@type": "Person", "name": "Batsukh Uuganbayar"}, {"@type": "Person", "name": "Romain Debienne"}, {"@type": "Person", "name": "Christopher Drouillard-Odena"}], "competitor": [{"@type": "Person", "name": "Damien Lapilus"}, {"@type": "Person", "name": "Nika Kobakhidze"}, {"@type": "Person", "name": "Samba Sima"}, {"@type": "Person", "name": "Batsukh Uuganbayar"}, {"@type": "Person", "name": "Romain Debienne"}, {"@type": "Person", "name": "Christopher Drouillard-Odena"}], "organizer": {"@type": "Organization", "name": "Hexagone MMA"}, "location": {"@type": "Place", "name": "Zenith Paris - La Villette", "address": "Zenith Paris - La Villette, Paris, France"}}, {"@type": "SportsEvent", "name": "ARES 47", "startDate": "2027-01-16", "endDate": "2027-01-16", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Walid Masmoudi"}, {"@type": "Person", "name": "Ghiles Oudelha"}, {"@type": "Person", "name": "Akhmed Amaev"}, {"@type": "Person", "name": "Sami Yahia"}, {"@type": "Person", "name": "Vincent del Guerra"}, {"@type": "Person", "name": "Chequina Noso Pedro"}, {"@type": "Person", "name": "Jimmy Vienot"}, {"@type": "Person", "name": "Phruethukorn Chaichongcharden"}], "competitor": [{"@type": "Person", "name": "Walid Masmoudi"}, {"@type": "Person", "name": "Ghiles Oudelha"}, {"@type": "Person", "name": "Akhmed Amaev"}, {"@type": "Person", "name": "Sami Yahia"}, {"@type": "Person", "name": "Vincent del Guerra"}, {"@type": "Person", "name": "Chequina Noso Pedro"}, {"@type": "Person", "name": "Jimmy Vienot"}, {"@type": "Person", "name": "Phruethukorn Chaichongcharden"}], "organizer": {"@type": "Organization", "name": "ARES"}, "location": {"@type": "Place", "name": "Marseille Sports Palace", "address": "Marseille Sports Palace, Marseille, France"}}, {"@type": "SportsEvent", "name": "UFC Fight Night 296", "startDate": "2027-01-16", "endDate": "2027-01-16", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Robert Valentin"}, {"@type": "Person", "name": "Gilbert Urbina"}, {"@type": "Person", "name": "Michael Aljarouj"}, {"@type": "Person", "name": "Alden Coria"}], "competitor": [{"@type": "Person", "name": "Robert Valentin"}, {"@type": "Person", "name": "Gilbert Urbina"}, {"@type": "Person", "name": "Michael Aljarouj"}, {"@type": "Person", "name": "Alden Coria"}], "organizer": {"@type": "Organization", "name": "UFC"}, "location": {"@type": "Place", "name": "Dallas", "address": "Dallas, Texas, United States"}}, {"@type": "SportsEvent", "name": "UFC 336", "startDate": "2027-01-30", "endDate": "2027-01-30", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Delphine Benouaich"}, {"@type": "Person", "name": "Alice Ardelean"}], "competitor": [{"@type": "Person", "name": "Delphine Benouaich"}, {"@type": "Person", "name": "Alice Ardelean"}], "organizer": {"@type": "Organization", "name": "UFC"}, "location": {"@type": "Place", "name": "Toronto", "address": "Toronto, Ontario, Canada"}}, {"@type": "SportsEvent", "name": "ARES 48", "startDate": "2027-02-05", "endDate": "2027-02-05", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Modibo Diakite"}, {"@type": "Person", "name": "Josh O'Connor"}], "competitor": [{"@type": "Person", "name": "Modibo Diakite"}, {"@type": "Person", "name": "Josh O'Connor"}], "organizer": {"@type": "Organization", "name": "ARES"}, "location": {"@type": "Place", "name": "Adidas Arenas", "address": "Adidas Arenas, Paris, France"}}, {"@type": "SportsEvent", "name": "HXMMA 51", "startDate": "2027-02-06", "endDate": "2027-02-06", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Hugo Guillon"}, {"@type": "Person", "name": "Clement Giordanengo"}, {"@type": "Person", "name": "Yassine Boughanem"}, {"@type": "Person", "name": "Mahamadou Soukouna"}, {"@type": "Person", "name": "Elie Caille"}, {"@type": "Person", "name": "Axel Nobou"}], "competitor": [{"@type": "Person", "name": "Hugo Guillon"}, {"@type": "Person", "name": "Clement Giordanengo"}, {"@type": "Person", "name": "Yassine Boughanem"}, {"@type": "Person", "name": "Mahamadou Soukouna"}, {"@type": "Person", "name": "Elie Caille"}, {"@type": "Person", "name": "Axel Nobou"}], "organizer": {"@type": "Organization", "name": "Hexagone MMA"}, "location": {"@type": "Place", "name": "Arena Futuroscope", "address": "Arena Futuroscope, Poitiers, France"}}, {"@type": "SportsEvent", "name": "UFC Fight Night 298", "startDate": "2027-02-07", "endDate": "2027-02-07", "url": "https://mmaradar.fr/", "image": "https://mmaradar.fr/partage.jpg", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Mixed Martial Arts", "performer": [{"@type": "Person", "name": "Benoit Saint Denis"}, {"@type": "Person", "name": "Quillan Salkilld"}], "competitor": [{"@type": "Person", "name": "Benoit Saint Denis"}, {"@type": "Person", "name": "Quillan Salkilld"}], "organizer": {"@type": "Organization", "name": "UFC"}, "location": {"@type": "Place", "name": "Sydney", "address": "Sydney, New South Wales, Australia"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>Prochains combats <em>des francophones</em></h1>
+    <p class="sub">27 combats annoncés &middot; mis à jour le 12 décembre 2026</p>
+    <p class="sub-liste"><a href="combattants.html">Liste des combattants &rarr;</a></p>
+  </header>
+
+  <details class="recap">
+    <summary class="recap__bar">DERNIERS RÉSULTATS
+      <span class="recap__chev" aria-hidden="true">&#9656;</span></summary>
+    <div class="recap__body">
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Ylies Djiroun vs Mohammad Fahmi"><a class="rl__lien" href="combattants/ylies-djiroun.html">Ylies Djiroun</a> <em>vs Mohammad Fahmi</em></span>
+        <span class="rl__meth" data-complet="Submission (Guillotine Choke)">Submission (Guillotine Choke)</span>
+        <span class="rl__ev" title="PFL - PFL MENA 12: MMA's Most Wanted"><img class="rl__logo" src="logos/pfl.png" alt="PFL" style="height:11.5px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Alexis Nicolas vs Bilal Bakhouche-Chareuf"><a class="rl__lien" href="combattants/alexis-nicolas.html">Alexis Nicolas</a> <em>vs Bilal Bakhouche-Chareuf</em></span>
+        <span class="rl__meth" data-complet="Decision (Unanimous)">Decision (Unanimous)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Mehdi Saadi vs Elias Boudegzdame"><a class="rl__lien" href="combattants/mehdi-saadi.html">Mehdi Saadi</a> <em>vs Elias Boudegzdame</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches)">TKO (Punches)</span>
+        <span class="rl__ev" title="PFL - PFL MENA 12: MMA's Most Wanted"><img class="rl__logo" src="logos/pfl.png" alt="PFL" style="height:11.5px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Jade Jorand vs Noelle Grandjean"><a class="rl__lien" href="combattants/jade-jorand.html">Jade Jorand</a> <em>vs Noelle Grandjean</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches and Knees)">TKO (Punches and Knees)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Alou Camara vs Arthur Polidoro"><a class="rl__lien" href="combattants/alou-camara.html">Alou Camara</a> <em>vs Arthur Polidoro</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches and Elbows)">TKO (Punches and Elbows)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Assita Ouattara vs Jaylane Rebeka Valente"><a class="rl__lien" href="combattants/assita-ouattara.html">Assita Ouattara</a> <em>vs Jaylane Rebeka Valente</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches and Elbows)">TKO (Punches and Elbows)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--d">D</span>
+        <span class="rl__nom" data-complet="Bilal Bakhouche-Chareuf vs Alexis Nicolas"><a class="rl__lien" href="combattants/bilal-bakhouche-chareuf.html">Bilal Bakhouche-Chareuf</a> <em>vs Alexis Nicolas</em></span>
+        <span class="rl__meth" data-complet="Decision (Unanimous)">Decision (Unanimous)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--d">D</span>
+        <span class="rl__nom" data-complet="Elias Boudegzdame vs Mehdi Saadi"><a class="rl__lien" href="combattants/elias-boudegzdame.html">Elias Boudegzdame</a> <em>vs Mehdi Saadi</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches)">TKO (Punches)</span>
+        <span class="rl__ev" title="PFL - PFL MENA 12: MMA's Most Wanted"><img class="rl__logo" src="logos/pfl.png" alt="PFL" style="height:11.5px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--d">D</span>
+        <span class="rl__nom" data-complet="Noelle Grandjean vs Jade Jorand"><a class="rl__lien" href="combattants/noelle-grandjean.html">Noelle Grandjean</a> <em>vs Jade Jorand</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches and Knees)">TKO (Punches and Knees)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">11 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Bogdan Ozdoev vs Axel Djarallah"><a class="rl__lien" href="combattants/bogdan-ozdoev.html">Bogdan Ozdoev</a> <em>vs Axel Djarallah</em></span>
+        <span class="rl__meth" data-complet="TKO (Punches)">TKO (Punches)</span>
+        <span class="rl__ev" title="ARES 46"><img class="rl__logo" src="logos/ares.png" alt="ARES" style="height:13.6px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">05 DEC</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Matthieu Letho Duclos vs Modestino Rodrigues"><a class="rl__lien" href="combattants/matthieu-letho-duclos.html">Matthieu Letho Duclos</a> <em>vs Modestino Rodrigues</em></span>
+        <span class="rl__meth" data-complet="Decision (Unanimous)">Decision (Unanimous)</span>
+        <span class="rl__ev" title="UFC Fight Night 295"><img class="rl__logo" src="logos/ufc.svg" alt="UFC" style="height:11.0px"></span>
+      </div>
+      <div class="rl">
+        <span class="rl__date">27 NOV</span>
+        <span class="rl__badge rl__badge--v">V</span>
+        <span class="rl__nom" data-complet="Davy Gallon vs Theo Ulrich"><a class="rl__lien" href="combattants/davy-gallon.html">Davy Gallon</a> <em>vs Theo Ulrich</em></span>
+        <span class="rl__meth" data-complet="Decision (Unanimous)">Decision (Unanimous)</span>
+        <span class="rl__ev" title="Hexagone MMA 49 - Hexagone MMA 49"><img class="rl__logo" src="logos/hexagone.png" alt="Hexagone MMA" style="height:17.4px"></span>
+      </div>
+    </div>
+  </details>
+
+  <div class="outils">
+    <input id="recherche" class="outils__recherche" type="search"
+           placeholder="Rechercher un combattant..."
+           aria-label="Rechercher un combattant">
+  </div>
+  <main>
+  <section>
+    <div class="mois">
+      <span class="mois__titre">DÉCEMBRE<span class="annee">2026</span></span>
+      <span class="mois__filet"></span>
+    </div>
+    
+    <details class="ev" data-orga="ksw" data-noms="hugo deux|hugo deux|adam soldaev|adam soldaev|souheil kaouchen|souheil kaouchen|oleksii polishchuk|oleksii polishchuk">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">19 DEC</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ksw.png" alt="KSW" data-couleur="1" style="height:16.3px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="KSW 124">KSW 124</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/pl.png" alt="" loading="lazy" title="PreZero Arena, Gliwice, Poland"><span class="ev__ville" title="PreZero Arena, Gliwice, Poland">Gliwice</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Hugo Deux, Souheil Kaouchen">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Hugo Deux, Souheil Kaouchen</span>
+        </span></span>
+        <span class="ck"><span class="jchip jchip--hot">J-7</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Lightweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/hugo-deux.html" data-complet="Hugo Deux">Hugo Deux</a><span class="fight__rec">7-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Adam Soldaev">Adam Soldaev</span><span class="fight__rec">11-3-0</span></span><img class="flag" src="https://flagcdn.com/h20/pl.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Featherweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/souheil-kaouchen.html" data-complet="Souheil Kaouchen">Souheil Kaouchen</a><span class="fight__rec">3-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Oleksii Polishchuk">Oleksii Polishchuk</span><span class="fight__rec">15-7-0</span></span><img class="flag" src="https://flagcdn.com/h20/ua.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2026-12-19-ksw-124.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a><span class="ev__diffusion">20h30&nbsp;: <a href="https://rmcsport.tv" target="_blank" rel="noopener">RMC Sport Live 2</a></span></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/KSW-124-Pawlak-vs-Kuberski-114438" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="pfl" data-noms="taylor lapilus|taylor lapilus|mitchell mckee|mitchell mckee|boris atangana|boris atangana|bryan battle|bryan battle|abdoul abdouraguimov|abdoul abdouraguimov|andreeas binder|andreeas binder|alex lohore|alex lohore|oualy tandia|oualy tandia|ilian bouafia|ilian bouafia|fabian edwards|fabian edwards|baris adiguzel|baris adiguzel|jack cartwright|jack cartwright|bafode gassama|bafode gassama|coby bradford|coby bradford|adam meskini|adam meskini|brandon brachet|brandon brachet|zakaria hamou|zakaria hamou|amin bouazza|amin bouazza|mathilde aschenbrenner|mathilde aschenbrenner|shelda chipito|shelda chipito">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">19 DEC</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/pfl.png" alt="PFL" data-couleur="1" style="height:18.5px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="PFL Lyon 2026"><span class="nom-long">PFL Lyon 2026</span><span class="nom-court">PFL Lyon</span></span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy" title="LDLC Arena, Lyon, France"><span class="ev__ville" title="LDLC Arena, Lyon, France">Lyon</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Taylor Lapilus, Boris Atangana, Abdoul Abdouraguimov, Alex Lohore, Oualy Tandia, Ilian Bouafia, Baris Adiguzel, Bafode Gassama, Adam Meskini, Brandon Brachet, Zakaria Hamou, Amin Bouazza, Mathilde Aschenbrenner">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Taylor Lapilus, Boris Atangana, Abdoul Abdouraguimov, Alex Lohore, Oualy Tandia, Ilian Bouafia, Baris Adiguzel, Bafode Gassama, Adam Meskini, Brandon Brachet, Zakaria Hamou, Amin Bouazza, Mathilde Aschenbrenner</span>
+        </span></span>
+        <span class="ck"><span class="jchip jchip--hot">J-7</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Bantamweight</span>
+          <span class="ck fight__titre-bloc"><svg class="belt" viewBox="0 0 36 14" width="26" height="10" aria-hidden="true"><rect x="0" y="4" width="36" height="6" rx="3" fill="#f2c14e"/><circle cx="18" cy="7" r="6.5" fill="#f2c14e" stroke="#0a0a0c" stroke-width="1.5"/><circle cx="18" cy="7" r="3" fill="#fff3cf"/></svg><span class="sr">titre en jeu</span></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/taylor-lapilus.html" data-complet="Taylor Lapilus">Taylor Lapilus</a><span class="fight__rec">25-4-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Mitchell McKee">Mitchell McKee</span><span class="fight__rec">11-0-0</span></span><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Middleweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/be.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/boris-atangana.html" data-complet="Boris Atangana">Boris Atangana</a><span class="fight__rec">9-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Bryan Battle">Bryan Battle</span><span class="fight__rec">13-3-0</span></span><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/abdoul-abdouraguimov.html" data-complet="Abdoul Abdouraguimov">Abdoul Abdouraguimov</a><span class="fight__rec">20-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Andreeas Binder">Andreeas Binder</span><span class="fight__rec">12-1-0</span></span><img class="flag" src="https://flagcdn.com/h20/ro.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/alex-lohore.html" data-complet="Alex Lohore">Alex Lohore</a><span class="fight__rec">26-12-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/oualy-tandia.html" data-complet="Oualy Tandia">Oualy Tandia</a><span class="fight__rec">6-0-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Middleweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/dz.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/ilian-bouafia.html" data-complet="Ilian Bouafia">Ilian Bouafia</a><span class="fight__rec">8-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Fabian Edwards">Fabian Edwards</span><span class="fight__rec">16-5-0</span></span><img class="flag" src="https://flagcdn.com/h20/gb-eng.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Bantamweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/baris-adiguzel.html" data-complet="Baris Adiguzel">Baris Adiguzel</a><span class="fight__rec">10-2-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Jack Cartwright">Jack Cartwright</span><span class="fight__rec">14-2-0</span></span><img class="flag" src="https://flagcdn.com/h20/gb-eng.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Light Heavyweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/bafode-gassama.html" data-complet="Bafode Gassama">Bafode Gassama</a><span class="fight__rec">4-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Coby Bradford">Coby Bradford</span><span class="fight__rec">6-4-0</span></span><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Featherweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/adam-meskini.html" data-complet="Adam Meskini">Adam Meskini</a><span class="fight__rec">11-3-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/brandon-brachet.html" data-complet="Brandon Brachet">Brandon Brachet</a><span class="fight__rec">9-1-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Featherweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/zakaria-hamou.html" data-complet="Zakaria Hamou">Zakaria Hamou</a><span class="fight__rec">4-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/amin-bouazza.html" data-complet="Amin Bouazza">Amin Bouazza</a><span class="fight__rec">4-0-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Strawweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/mathilde-aschenbrenner.html" data-complet="Mathilde Aschenbrenner">Mathilde Aschenbrenner</a><span class="fight__rec">3-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Shelda Chipito">Shelda Chipito</span><span class="fight__rec">2-0-0</span></span><img class="flag" src="https://flagcdn.com/h20/zm.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2026-12-19-pfl-lyon-2026.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a><span class="ev__diffusion">17h&nbsp;: <a href="https://www.twitch.tv/rmcsport" target="_blank" rel="noopener">Twitch RMC Sport</a><br>20h30&nbsp;: <a href="https://www.rmcsport.tv" target="_blank" rel="noopener">RMC Sport 1</a></span></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/Professional-Fighters-League-PFL-Lyon-2026-Lapilus-vs-McKee-114297" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+  </section>
+  <section>
+    <div class="mois">
+      <span class="mois__titre">JANVIER<span class="annee">2027</span></span>
+      <span class="mois__filet"></span>
+    </div>
+    
+    <details class="ev" data-orga="hexagone" data-noms="damien lapilus|damien lapilus|nika kobakhidze|nika kobakhidze|samba sima|samba sima|batsukh uuganbayar|batsukh uuganbayar|romain debienne|romain debienne|christopher drouillard odena|christopher drouillard odena">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">08 JANV</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/hexagone.png" alt="Hexagone MMA" data-couleur="1" style="height:28px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="Hexagone MMA 50">Hexagone MMA 50</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy" title="Zenith Paris - La Villette, Paris, France"><span class="ev__ville" title="Zenith Paris - La Villette, Paris, France">Paris</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Damien Lapilus, Samba Sima, Romain Debienne">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Damien Lapilus, Samba Sima, Romain Debienne</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-27</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Featherweight</span>
+          <span class="ck fight__titre-bloc"><svg class="belt" viewBox="0 0 36 14" width="26" height="10" aria-hidden="true"><rect x="0" y="4" width="36" height="6" rx="3" fill="#f2c14e"/><circle cx="18" cy="7" r="6.5" fill="#f2c14e" stroke="#0a0a0c" stroke-width="1.5"/><circle cx="18" cy="7" r="3" fill="#fff3cf"/></svg><span class="sr">titre en jeu</span></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/damien-lapilus.html" data-complet="Damien Lapilus">Damien Lapilus</a><span class="fight__rec">23-15-3</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Nika Kobakhidze">Nika Kobakhidze</span><span class="fight__rec">8-3-0</span></span><img class="flag" src="https://flagcdn.com/h20/ge.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Flyweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/samba-sima.html" data-complet="Samba Sima">Samba Sima</a><span class="fight__rec">4-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Batsukh Uuganbayar">Batsukh Uuganbayar</span><span class="fight__rec">5-1-0</span></span><img class="flag" src="https://flagcdn.com/h20/mn.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/romain-debienne.html" data-complet="Romain Debienne">Romain Debienne</a><span class="fight__rec">12-8-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Christopher Drouillard-Odena">Christopher Drouillard-Odena</span><span class="fight__rec">4-3-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-01-08-hexagone-mma-50.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/HXMMA-50-Hexagone-MMA-50-115351" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="ares" data-noms="walid masmoudi|walid masmoudi|ghiles oudelha|ghiles oudelha|akhmed amaev|akhmed amaev|sami yahia|sami yahia|vincent del guerra|vincent del guerra|chequina noso pedro|chequina noso pedro|jimmy vienot|jimmy vienot|title chai|title chai">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">16 JANV</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ares.png" alt="ARES" data-couleur="1" style="height:21.9px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="ARES 47">ARES 47</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy" title="Marseille Sports Palace, Marseille, France"><span class="ev__ville" title="Marseille Sports Palace, Marseille, France">Marseille</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Walid Masmoudi, Ghiles Oudelha, Akhmed Amaev, Sami Yahia, Vincent del Guerra, Jimmy Vienot, Title Chai">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Walid Masmoudi, Ghiles Oudelha, Akhmed Amaev, Sami Yahia, Vincent del Guerra, Jimmy Vienot, Title Chai</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-35</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Lightweight</span>
+          <span class="ck fight__titre-bloc"><svg class="belt" viewBox="0 0 36 14" width="26" height="10" aria-hidden="true"><rect x="0" y="4" width="36" height="6" rx="3" fill="#f2c14e"/><circle cx="18" cy="7" r="6.5" fill="#f2c14e" stroke="#0a0a0c" stroke-width="1.5"/><circle cx="18" cy="7" r="3" fill="#fff3cf"/></svg><span class="sr">titre en jeu</span></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/tn.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/walid-masmoudi.html" data-complet="Walid Masmoudi">Walid Masmoudi</a><span class="fight__rec">5-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/ghiles-oudelha.html" data-complet="Ghiles Oudelha">Ghiles Oudelha</a><span class="fight__rec">16-8-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Flyweight</span>
+          <span class="ck fight__titre-bloc"><svg class="belt" viewBox="0 0 36 14" width="26" height="10" aria-hidden="true"><rect x="0" y="4" width="36" height="6" rx="3" fill="#f2c14e"/><circle cx="18" cy="7" r="6.5" fill="#f2c14e" stroke="#0a0a0c" stroke-width="1.5"/><circle cx="18" cy="7" r="3" fill="#fff3cf"/></svg><span class="sr">titre en jeu</span></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/ru.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/akhmed-amaev.html" data-complet="Akhmed Amaev">Akhmed Amaev</a><span class="fight__rec">6-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/sami-yahia.html" data-complet="Sami Yahia">Sami Yahia</a><span class="fight__rec">14-6-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Catchweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/vincent-del-guerra.html" data-complet="Vincent del Guerra">Vincent del Guerra</a><span class="fight__rec">35-22-1</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Chequina Noso Pedro">Chequina Noso Pedro</span><span class="fight__rec">10-5-0</span></span><img class="flag" src="https://flagcdn.com/h20/ao.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/jimmy-vienot.html" data-complet="Jimmy Vienot">Jimmy Vienot</a><span class="fight__rec">3-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/title-chai.html" data-complet="Title Chai">Title Chai</a><span class="fight__rec">4-4-1</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-01-16-ares-47.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="ufc" data-noms="robert valentin|robert valentin|gilbert urbina|gilbert urbina|michael aljarouj|michael aljarouj|alden coria|alden coria">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">16 JANV</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ufc.svg" alt="UFC" data-couleur="1" style="height:17.7px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="UFC Fight Night 296">UFC Fight Night 296</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy" title="Dallas, Texas, United States"><span class="ev__ville" title="Dallas, Texas, United States">Dallas, TX</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Robert Valentin, Michael Aljarouj">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Robert Valentin, Michael Aljarouj</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-35</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Middleweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/ch.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/robert-valentin.html" data-complet="Robert Valentin">Robert Valentin</a><span class="fight__rec">12-6-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Gilbert Urbina">Gilbert Urbina</span><span class="fight__rec">8-4-0</span></span><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Flyweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/michael-aljarouj.html" data-complet="Michael Aljarouj">Michael Aljarouj</a><span class="fight__rec">13-4-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Alden Coria">Alden Coria</span><span class="fight__rec">13-4-0</span></span><img class="flag" src="https://flagcdn.com/h20/us.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-01-16-ufc-fight-night-296.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/UFC-Fight-Night-296-Rodriguez-vs-Garcia-115357" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="ufc" data-noms="delphine benouaich|delphine benouaich|alice ardelean|alice ardelean">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">30 JANV</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ufc.svg" alt="UFC" data-couleur="1" style="height:17.7px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="UFC 336">UFC 336</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/ca.png" alt="" loading="lazy" title="Toronto, Ontario, Canada"><span class="ev__ville" title="Toronto, Ontario, Canada">Toronto, ON</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Delphine Benouaich">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Delphine Benouaich</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-49</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Strawweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/delphine-benouaich.html" data-complet="Delphine Benouaich">Delphine Benouaich</a><span class="fight__rec">8-2-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Alice Ardelean">Alice Ardelean</span><span class="fight__rec">12-7-0</span></span><img class="flag" src="https://flagcdn.com/h20/ro.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-01-30-ufc-336.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/UFC-336-Van-vs-Kape-115075" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+  </section>
+  <section>
+    <div class="mois">
+      <span class="mois__titre">FÉVRIER<span class="annee">2027</span></span>
+      <span class="mois__filet"></span>
+    </div>
+    
+    <details class="ev" data-orga="ares" data-noms="modibo diakite|modibo diakite|josh o connor|josh o connor">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">05 FEVR</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ares.png" alt="ARES" data-couleur="1" style="height:21.9px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="ARES 48">ARES 48</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy" title="Adidas Arenas, Paris, France"><span class="ev__ville" title="Adidas Arenas, Paris, France">Paris</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Modibo Diakite">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Modibo Diakite</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-55</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Featherweight</span>
+          <span class="ck fight__titre-bloc"><svg class="belt" viewBox="0 0 36 14" width="26" height="10" aria-hidden="true"><rect x="0" y="4" width="36" height="6" rx="3" fill="#f2c14e"/><circle cx="18" cy="7" r="6.5" fill="#f2c14e" stroke="#0a0a0c" stroke-width="1.5"/><circle cx="18" cy="7" r="3" fill="#fff3cf"/></svg><span class="sr">titre en jeu</span></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/modibo-diakite.html" data-complet="Modibo Diakite">Modibo Diakite</a><span class="fight__rec">5-0-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Josh O'Connor">Josh O'Connor</span><span class="fight__rec">10-0-1</span></span><img class="flag" src="https://flagcdn.com/h20/gb-wls.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-02-05-ares-48.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/ARES-48-OConnor-vs-Diakite-115647" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="hexagone" data-noms="hugo guillon|hugo guillon|clement giordanengo|clement giordanengo|yassine boughanem|yassine boughanem|mahamadou soukouna|mahamadou soukouna|elie caille|elie caille|axel nobou|axel nobou">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">06 FEVR</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/hexagone.png" alt="Hexagone MMA" data-couleur="1" style="height:28px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="Hexagone MMA 51">Hexagone MMA 51</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy" title="Arena Futuroscope, Poitiers, France"><span class="ev__ville" title="Arena Futuroscope, Poitiers, France">Poitiers</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Hugo Guillon, Clement Giordanengo, Yassine Boughanem, Mahamadou Soukouna, Elie Caille">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Hugo Guillon, Clement Giordanengo, Yassine Boughanem, Mahamadou Soukouna, Elie Caille</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-56</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Middleweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/hugo-guillon.html" data-complet="Hugo Guillon">Hugo Guillon</a><span class="fight__rec">7-2-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/clement-giordanengo.html" data-complet="Clement Giordanengo">Clement Giordanengo</a><span class="fight__rec">7-2-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/ma.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/yassine-boughanem.html" data-complet="Yassine Boughanem">Yassine Boughanem</a><span class="fight__rec">3-1-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/mahamadou-soukouna.html" data-complet="Mahamadou Soukouna">Mahamadou Soukouna</a><span class="fight__rec">5-2-0</span></span><img class="flag" src="https://flagcdn.com/h20/ml.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Welterweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/elie-caille.html" data-complet="Elie Caille">Elie Caille</a><span class="fight__rec">8-3-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Axel Nobou">Axel Nobou</span><span class="fight__rec">6-6-0</span></span><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-02-06-hexagone-mma-51.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/HXMMA-51-Hexagone-MMA-51-115534" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+    <details class="ev" data-orga="ufc" data-noms="benoit saint denis|benoit saint denis|quillan salkilld|quillan salkilld">
+      <summary class="ev__bar">
+        <span class="ck"><span class="ev__date">07 FEVR</span></span>
+        <span class="ck"><img class="ev__logo" src="logos/ufc.svg" alt="UFC" data-couleur="1" style="height:17.7px"></span>
+        <span class="ck"><span class="ev__nom" data-complet="UFC Fight Night 298">UFC Fight Night 298</span></span>
+        <span class="ck"><img class="flag" src="https://flagcdn.com/h20/au.png" alt="" loading="lazy" title="Sydney, New South Wales, Australia"><span class="ev__ville" title="Sydney, New South Wales, Australia">Sydney, NSW</span></span>
+        <span class="ck ev__avec"><span class="ev__avec-txt" data-complet="Benoit Saint Denis">
+          <span class="ev__avec-label">AVEC&nbsp;: </span>
+          <span class="ev__avec-noms">Benoit Saint Denis</span>
+        </span></span>
+        <span class="ck"><span class="jchip">J-57</span></span>
+        <span class="ck"><span class="ev__chev" aria-hidden="true">&#9656;</span></span>
+      </summary>
+      <div class="ev__body">
+        <div class="duel">
+        <div class="fight">
+          <span class="ck fight__cat">Lightweight</span>
+          <span class="ck fight__titre-bloc"></span>
+          <span class="ck"><img class="flag" src="https://flagcdn.com/h20/fr.png" alt="" loading="lazy"><span class="fight__col"><a class="fight__nom fight__nom--suivi" href="combattants/benoit-saint-denis.html" data-complet="Benoit Saint Denis">Benoit Saint Denis</a><span class="fight__rec">17-4-0</span></span></span>
+          <span class="ck"><span class="fight__vs">VS</span></span>
+          <span class="ck"><span class="fight__col"><span class="fight__nom" data-complet="Quillan Salkilld">Quillan Salkilld</span><span class="fight__rec">13-1-0</span></span><img class="flag" src="https://flagcdn.com/h20/au.png" alt="" loading="lazy"></span>
+        </div>
+        </div>
+        <div class="ev__foot">
+          <span class="ev__gauche"><a class="ev__ics" href="agenda/2027-02-07-ufc-fight-night-298.ics" download title="Ajouter cet évènement à mon agenda" aria-label="Ajouter cet évènement à mon agenda"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M2.5 8.5h15"/><path d="M6.5 2.5v3"/><path d="M13.5 2.5v3"/><path d="M10 11v4"/><path d="M8 13h4"/></svg></a></span>
+          <span class="ev__actions"><a href="https://www.sherdog.com/events/UFC-Fight-Night-298-Salkilld-vs-St-Denis-115104" target="_blank" rel="noopener">Carte complète &rarr;</a></span>
+        </div>
+      </div>
+    </details>
+  </section>
+  </main>
+
+  <div class="install" id="install" hidden>
+    <span class="install__txt"><b>MMA Radar</b> sur ton écran d'accueil</span>
+    <button class="install__oui" id="install-oui" type="button">Installer</button>
+    <button class="install__non" id="install-non" type="button"
+            aria-label="Fermer">&times;</button>
+  </div>
+
+  <footer>
+    <p>Données issues de Sherdog. Les cartes évoluent, vérifie avant de bloquer ta soirée.</p>
+    <p>Pour toute question, suggestion ou mise à jour : <a href="mailto:contact@mmaradar.fr">contact@mmaradar.fr</a></p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  function norm(t) {
+    return t.toLowerCase().normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/[-'.]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  var champ = document.getElementById("recherche");
+
+  // Infobulle seulement sur les textes reellement coupes.
+  // On mesure au moment ou la souris arrive dessus : a cet instant les
+  // polices sont chargees, le volet est ouvert, la mesure est fiable.
+  document.addEventListener("mouseover", function (ev) {
+    var el = ev.target.closest ? ev.target.closest("[data-complet]") : null;
+    if (!el) return;
+    var deborde = el.scrollWidth > el.clientWidth + 1;
+    if (!deborde && el.parentElement) {
+      deborde = el.scrollWidth > el.parentElement.clientWidth + 1;
+    }
+    if (deborde) {
+      el.setAttribute("title", el.dataset.complet);
+    } else {
+      el.removeAttribute("title");
+    }
+  }, true);
+
+  if (!champ) return;
+
+  // Normalise caractere par caractere, en gardant la correspondance avec
+  // le texte d'origine : indispensable pour surligner au bon endroit
+  // quand la recherche ignore les accents.
+  function normAvecIndex(texte) {
+    var sortie = "", index = [];
+    for (var i = 0; i < texte.length; i++) {
+      var c = texte[i].toLowerCase()
+                      .normalize("NFD")
+                      .replace(/[\u0300-\u036f]/g, "")
+                      .replace(/[-'.\u2019]/g, " ");
+      for (var j = 0; j < c.length; j++) {
+        sortie += c[j];
+        index.push(i);
+      }
+    }
+    return { texte: sortie, index: index };
+  }
+
+  // ---------- installation sur l'ecran d'accueil ----------
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
+
+  (function () {
+    var bandeau = document.getElementById("install");
+    if (!bandeau) return;
+
+    var refuse = false;
+    try { refuse = localStorage.getItem("install-refuse") === "1"; } catch (e) {}
+
+    // deja installe : on ne propose rien
+    var installe = window.matchMedia("(display-mode: standalone)").matches
+      || window.navigator.standalone === true;
+    if (installe || refuse) return;
+
+    // L'installation n'a d'interet que sur telephone : sur ordinateur
+    // le bandeau encombre pour rien.
+    var tactile = window.matchMedia("(pointer: coarse)").matches
+      || /android|iphone|ipad|ipod/i.test(navigator.userAgent);
+    if (!tactile) return;
+
+    var invite = null;
+
+    window.addEventListener("beforeinstallprompt", function (ev) {
+      ev.preventDefault();
+      invite = ev;
+      bandeau.hidden = false;
+    });
+
+    // Sur iPhone et iPad, le navigateur ne propose rien : l'installation
+    // passe par le bouton de partage. On explique au lieu d'un bouton
+    // inutile. Depuis iPadOS 13, un iPad se declare comme un Mac : on le
+    // reconnait a son ecran tactile, sinon il n'aurait aucune indication.
+    var iOS = /iphone|ipad|ipod/i.test(navigator.userAgent)
+      || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (iOS) {
+      bandeau.querySelector(".install__txt").innerHTML =
+        "<b>MMA Radar</b> sur ton écran d'accueil : "
+        + "<svg viewBox=\"0 0 20 20\" width=\"13\" height=\"13\" fill=\"none\" "
+        + "stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" "
+        + "stroke-linejoin=\"round\" aria-hidden=\"true\" "
+        + "style=\"vertical-align:-2px\">"
+        + "<path d=\"M10 2.6v9\"/><path d=\"M6.8 5.6 10 2.4l3.2 3.2\"/>"
+        + "<path d=\"M5 9.2H3.6v8h12.8v-8H15\"/></svg>"
+        + " puis <b>Sur l'écran d'accueil</b>";
+      bandeau.querySelector(".install__oui").hidden = true;
+      bandeau.hidden = false;
+    }
+
+    document.getElementById("install-oui").addEventListener("click", function () {
+      if (!invite) return;
+      invite.prompt();
+      invite = null;
+      bandeau.hidden = true;
+    });
+
+    document.getElementById("install-non").addEventListener("click", function () {
+      bandeau.hidden = true;
+      try { localStorage.setItem("install-refuse", "1"); } catch (e) {}
+    });
+
+    window.addEventListener("appinstalled", function () {
+      bandeau.hidden = true;
+      // compte dans Umami, onglet Evenements (installation confirmee)
+      if (window.umami && typeof window.umami.track === "function") {
+        try { window.umami.track("Installation"); } catch (e) {}
+      }
+    });
+  })();
+
+  // ---------- pronostics (mode demonstration) ----------
+  // Les votes restent dans le navigateur du visiteur. Les compteurs de
+  // depart sont simules a partir de l'identifiant du combat, pour que la
+  // barre ait l'air vivante pendant les essais.
+  var VOTES_MINI = 10;   // sous ce total, on n'affiche pas de pourcentage
+
+  function graine(texte) {
+    var h = 0;
+    for (var i = 0; i < texte.length; i++) {
+      h = (h * 31 + texte.charCodeAt(i)) % 100000;
+    }
+    return h;
+  }
+
+  function comptes(id) {
+    var enregistre = null;
+    try { enregistre = localStorage.getItem("pronostic:" + id); } catch (e) {}
+    if (enregistre) {
+      try { return JSON.parse(enregistre); } catch (e) {}
+    }
+    var g = graine(id);
+    return { g: 6 + (g % 47), d: 6 + ((g >> 3) % 41), moi: null };
+  }
+
+  function enregistrer(id, etat) {
+    try { localStorage.setItem("pronostic:" + id, JSON.stringify(etat)); }
+    catch (e) {}
+  }
+
+  function afficher(bloc, etat) {
+    var total = etat.g + etat.d;
+    var gauche = bloc.querySelector(".vote__cote--g");
+    var droite = bloc.querySelector(".vote__cote--d");
+    var pg = total ? Math.round((etat.g / total) * 100) : 50;
+    var pd = 100 - pg;
+
+    gauche.style.width = pg + "%";
+    droite.style.width = pd + "%";
+
+    var assez = total >= VOTES_MINI;
+    gauche.querySelector(".vote__pct").textContent = assez ? pg + "%" : "";
+    droite.querySelector(".vote__pct").textContent = assez ? pd + "%" : "";
+
+    bloc.classList.toggle("vote--fait", !!etat.moi);
+    gauche.classList.toggle("vote__cote--choisi", etat.moi === "g");
+    droite.classList.toggle("vote__cote--choisi", etat.moi === "d");
+
+    bloc.title = etat.moi
+      ? "Ton pronostic est enregistre"
+      : (assez ? total + " pronostics" : "Sois le premier a pronostiquer");
+  }
+
+  document.querySelectorAll(".vote").forEach(function (bloc) {
+    var id = bloc.dataset.combat;
+    afficher(bloc, comptes(id));
+
+    bloc.addEventListener("click", function (ev) {
+      var bouton = ev.target.closest(".vote__cote");
+      if (!bouton) return;
+      var cote = bouton.dataset.cote;
+      var etat = comptes(id);
+      if (etat.moi === cote) return;          // deja vote de ce cote
+      if (etat.moi) { etat[etat.moi] -= 1; }  // changement d'avis
+      etat[cote] += 1;
+      etat.moi = cote;
+      enregistrer(id, etat);
+      afficher(bloc, etat);
+    });
+  });
+
+  var A_SURLIGNER = ".ev__avec-noms, .fight__nom, .rl__nom";
+
+  function surligner(q) {
+    document.querySelectorAll(A_SURLIGNER).forEach(function (el) {
+      if (el.dataset.brut === undefined) {
+        el.dataset.brut = el.innerHTML;
+      }
+      if (!q) {
+        el.innerHTML = el.dataset.brut;
+        return;
+      }
+
+      // on travaille sur le texte seul, puis on reinjecte le balisage
+      var brut = el.dataset.brut;
+      var sansBalises = document.createElement("div");
+      sansBalises.innerHTML = brut;
+
+      var noeuds = [];
+      (function parcourir(n) {
+        for (var i = 0; i < n.childNodes.length; i++) {
+          var enfant = n.childNodes[i];
+          if (enfant.nodeType === 3) { noeuds.push(enfant); }
+          else { parcourir(enfant); }
+        }
+      })(sansBalises);
+
+      noeuds.forEach(function (noeud) {
+        var t = noeud.nodeValue;
+        var n = normAvecIndex(t);
+        var pos = n.texte.indexOf(q);
+        if (pos === -1) return;
+
+        var morceaux = document.createDocumentFragment();
+        var curseur = 0;
+        while (pos !== -1) {
+          var debut = n.index[pos];
+          var fin = n.index[pos + q.length - 1] + 1;
+          morceaux.appendChild(
+            document.createTextNode(t.slice(curseur, debut)));
+          var m = document.createElement("mark");
+          m.className = "trouve";
+          m.textContent = t.slice(debut, fin);
+          morceaux.appendChild(m);
+          curseur = fin;
+          pos = n.texte.indexOf(q, pos + q.length);
+        }
+        morceaux.appendChild(document.createTextNode(t.slice(curseur)));
+        noeud.parentNode.replaceChild(morceaux, noeud);
+      });
+
+      el.innerHTML = sansBalises.innerHTML;
+    });
+  }
+
+  // Une recherche est une vue temporaire : en vidant le champ, on rend
+  // la page telle qu'elle etait, y compris les volets deja ouverts.
+  var etatAvant = null;
+
+  champ.addEventListener("input", function () {
+    var q = norm(champ.value || "");
+    var volets = document.querySelectorAll("details.ev");
+
+    if (q && etatAvant === null) {
+      etatAvant = new Map();
+      volets.forEach(function (ev) { etatAvant.set(ev, ev.open); });
+    }
+
+    volets.forEach(function (ev) {
+      var visible = !q || norm(ev.dataset.noms || "").indexOf(q) !== -1;
+      ev.style.display = visible ? "" : "none";
+      if (q) ev.open = visible;
+    });
+
+    if (!q && etatAvant) {
+      volets.forEach(function (ev) { ev.open = etatAvant.get(ev) === true; });
+      etatAvant = null;
+    }
+    document.querySelectorAll("main section").forEach(function (sec) {
+      var un = sec.querySelector("details.ev:not([style*='display: none'])");
+      sec.style.display = un ? "" : "none";
+    });
+    surligner(q);
+  });
+})();
+</script>
+
+<script>
+(function () {
+  function compter(nom, infos) {
+    if (window.umami && typeof window.umami.track === "function") {
+      try { window.umami.track(nom, infos); } catch (e) {}
+    }
+  }
+  function nomEvenement(el) {
+    var ev = el.closest("details.ev");
+    var n = ev && ev.querySelector(".ev__nom");
+    return n ? (n.getAttribute("data-complet") || n.textContent).trim() : "";
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var bar = t.closest("summary.ev__bar");
+    if (bar) {
+      var ev = bar.parentElement;
+      if (ev && !ev.open) compter("Ouverture evenement", { evenement: nomEvenement(bar) });
+      return;
+    }
+    var recap = t.closest("summary.recap__bar");
+    if (recap) {
+      if (recap.parentElement && !recap.parentElement.open) compter("Ouverture resultats");
+      return;
+    }
+    var a = t.closest("a");
+    if (!a) return;
+    if (a.classList.contains("ev__ics")) {
+      compter("Ajout agenda", { evenement: nomEvenement(a) });
+    } else if (a.classList.contains("fight__nom--suivi")) {
+      compter("Fiche combattant", { combattant: a.textContent.trim() });
+    } else if (a.closest(".ev__diffusion")) {
+      compter("Lien diffusion", { evenement: nomEvenement(a) });
+    } else if (a.closest(".ev__actions")) {
+      compter("Carte complete", { evenement: nomEvenement(a) });
+    }
+  });
+  var champ = document.getElementById("recherche");
+  if (champ) {
+    champ.addEventListener("change", function () {
+      var q = champ.value.trim();
+      if (q.length >= 2) compter("Recherche", { terme: q.toLowerCase() });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
