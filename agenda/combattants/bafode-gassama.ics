@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bafode Gassama · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bafode-gassama-432759-coby-bradford-358061-2026-12-19@mmaradar.fr
+DTSTAMP:20261219T200730Z
+DTSTART:20261219T193000Z
+DTEND:20261219T223000Z
+SUMMARY:Bafode Gassama vs Coby Bradford · PFL Lyon 2026
+LOCATION:LDLC Arena\, Lyon\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (20:30)\nhttps://www.rmcsport.tv\nPrel
+ ims : RMC Sport sur Twitch et YouTube (17:00)\nTwitch https://www.twitch.
+ tv/rmcsport\nYouTube https://www.youtube.com/@rmcsportcombat\nFiche du co
+ mbattant : https://mmaradar.fr/combattants/bafode-gassama.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
