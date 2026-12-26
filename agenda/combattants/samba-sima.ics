@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samba Sima · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:batsukh-uuganbayar-307665-samba-sima-411650-2027-01-08@mmaradar.fr
+DTSTAMP:20261226T082358Z
+DTSTART:20270108T200000Z
+DTEND:20270108T230000Z
+SUMMARY:Samba Sima vs Batsukh Uuganbayar · Hexagone MMA 50
+LOCATION:Zenith Paris - La Villette\, Paris\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (21:00)\nhttps://www.rmcsport.tv/\nFic
+ he du combattant : https://mmaradar.fr/combattants/samba-sima.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

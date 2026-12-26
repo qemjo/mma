@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-hexagone-mma-50@mmaradar.fr
+DTSTAMP:20261226T082358Z
+DTSTART:20270108T200000Z
+DTEND:20270108T230000Z
+SUMMARY:Hexagone MMA 50
+LOCATION:Zenith Paris - La Villette\, Paris\, France
+DESCRIPTION:Damien Lapilus vs Nika Kobakhidze\nSamba Sima vs Batsukh Uugan
+ bayar\nRomain Debienne vs Christopher Odena\nDiffusion : RMC Sport 1\nhtt
+ ps://www.rmcsport.tv/\nhttps://www.sherdog.com/events/HXMMA-50-Hexagone-M
+ MA-50-115351
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Romain Debienne · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:christopher-drouillardodena-397609-romain-debienne-247303-2027-01-08@m
+ maradar.fr
+DTSTAMP:20261226T082358Z
+DTSTART:20270108T200000Z
+DTEND:20270108T230000Z
+SUMMARY:Romain Debienne vs Christopher Odena · Hexagone MMA 50
+LOCATION:Zenith Paris - La Villette\, Paris\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (21:00)\nhttps://www.rmcsport.tv/\nFic
+ he du combattant : https://mmaradar.fr/combattants/romain-debienne.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
