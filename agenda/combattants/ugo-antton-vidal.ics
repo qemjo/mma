@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MMA Radar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ugo Vidal · MMA Radar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:leonardo-paulo-santos-436881-ugoantton-vidal-433684-2027-01-08@mmarada
+ r.fr
+DTSTAMP:20270102T082337Z
+DTSTART:20270108T200000Z
+DTEND:20270108T230000Z
+SUMMARY:Ugo Vidal vs Leonardo Paulo Santos · Hexagone MMA 50
+LOCATION:Zenith Paris - La Villette\, Paris\, France
+DESCRIPTION:Diffusion : RMC Sport 1 (21:00)\nhttps://www.rmcsport.tv/\nFic
+ he du combattant : https://mmaradar.fr/combattants/ugo-antton-vidal.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le combat commence dans une heure
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
